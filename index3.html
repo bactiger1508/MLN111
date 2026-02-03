@@ -1,0 +1,329 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Dòng Thời Gian Sụp Đổ: Từ Chernobyl Đến Sự Sụp Đổ</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#8a2424", // Deep red (Đỏ thẫm)
+                        "background-light": "#0f0f0f", // Very dark gray for base
+                        "background-dark": "#000000", // Pure black
+                        "surface-light": "#1a1a1a", // Dark gray surface
+                        "surface-dark": "#121212", // Darker surface
+                        "accent": "#5c4d4d", // Muted brownish gray
+                        "text-main": "#e5e5e5",
+                        "text-muted": "#a3a3a3"
+                    },
+                    fontFamily: {
+                        display: ["'Playfair Display'", "serif"],
+                        body: ["'Roboto Mono'", "monospace"],
+                    },
+                },
+            },
+        };
+    </script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&amp;family=Roboto+Mono:wght@300;400;500&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+    <style>
+        .timeline-scroll::-webkit-scrollbar {
+            height: 6px;
+            background: #000
+        }
+
+        .timeline-scroll::-webkit-scrollbar-track {
+            background: #1a1a1a
+        }
+
+        .timeline-scroll::-webkit-scrollbar-thumb {
+            background-color: #8a1c1c;
+            border-radius: 4px
+        }
+
+        .grain-overlay {
+            pointer-events: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 50;
+            background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuAB3l8FgXn1Hmpe3deStHsPQlxM5_otn2aDmKAzfyMSScJSjhP_jLtB8qmqhT8JZVO6Edpa1ych5Yeq3Sj9rmlgOd3Sw3So8eaG7TnmNYicT_CflRr2bXXxBJMdokaLB-iLa2UVuj_0if9Qpouj_hKYr7j5nYTiq0tFUfOeKhoEfTR-26-EgbfZFrG7epwnwlZ25yjnNKWfHBPwiQwXBpXtPAGr0Qih_BfKcguFcKkg1S86wSg-3N_87fbFji3v5wBZZ_tMUEd0ygM);
+            opacity: 0.35;
+            mix-blend-mode: overlay
+        }
+
+        body {
+            background-color: #050505;
+            color: #d4d4d4
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet" />
+</head>
+
+<body
+    class="bg-background-light text-text-main font-body transition-colors duration-300 min-h-screen relative overflow-x-hidden selection:bg-primary selection:text-white">
+    <div class="grain-overlay pointer-events-none"></div>
+        
+    <main class="pt-24 pb-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto relative z-10">
+        <header
+            class="mb-16 text-center lg:text-left lg:flex lg:justify-between lg:items-end border-b border-gray-800 pb-8">
+            <div class="lg:w-2/3">
+                <p class="text-primary font-bold tracking-[0.2em] uppercase text-sm mb-3">Dự Án: Sự Tan Rã</p>
+                <h1 class="font-display text-5xl md:text-7xl text-white mb-6 leading-tight">
+                    Sự Sụp Đổ Của <br /><span class="italic font-serif text-gray-500">Một Đế Chế</span>
+                </h1>
+                <p class="text-lg md:text-xl text-gray-400 max-w-2xl leading-relaxed font-light">
+                    "Cái giá của những lời nói dối là gì?" Khám phá vai trò xúc tác của thảm họa Chernobyl trong sự tan
+                    rã của Liên Xô, từ vụ nổ lò phản ứng đến sự sụp đổ cuối cùng vào năm 1991.
+                </p>
+            </div>
+            <div class="mt-8 lg:mt-0 flex flex-col items-center lg:items-end space-y-2">
+                <span class="text-sm text-gray-500 uppercase tracking-widest">Phạm Vi Thời Gian</span>
+                <span class="font-display text-3xl text-gray-200">1986 — 1991</span>
+            </div>
+        </header>
+        <div class="relative w-full">
+            <div
+                class="absolute top-1/2 left-0 w-full h-px bg-gray-800 transform -translate-y-1/2 z-0 hidden lg:block opacity-50">
+            </div>
+            <div
+                class="timeline-scroll overflow-x-auto pb-12 pt-4 hide-scrollbar snap-x snap-mandatory flex lg:space-x-12 space-x-6 px-4">
+                <div class="snap-center shrink-0 w-80 md:w-96 relative group cursor-pointer">
+                    <div
+                        class="border-l-2 border-primary pl-4 mb-4 lg:mb-0 lg:absolute lg:top-1/2 lg:-translate-y-1/2 lg:left-0 lg:h-4 lg:w-0.5 lg:bg-primary z-10">
+                    </div>
+                    <div
+                        class="bg-surface-light border border-gray-800 shadow-lg hover:shadow-red-900/20 transition-all duration-300 transform hover:-translate-y-1 rounded-sm overflow-hidden h-full flex flex-col">
+                        <div class="h-48 overflow-hidden relative">
+                            <img alt="Chernobyl Reactor 4 smoking ruins"
+                                class="w-full h-full object-cover grayscale brightness-75 contrast-125 group-hover:grayscale-0 group-hover:brightness-100 transition duration-500"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrpDsdQ73Zb-MWW5TrIyTmqD48mn0pB8ruZPMWLebQQ_9pV22nVed7iyWdBZKx2pEKJM96Nv_CIOzExukAq5v7oPcGn3pJnjna0HN45AzDrutjxc84Qew5zdVta0xEpdl8eCrROkamCHG7X3GnqCNPK8QXOeEi3RjjcPed0zfqyo6XIHolKtEA2dqQWnuayQx7aN_bGdnRrM87qRew1l5mp9jXV9NjHbfgwHonzyHlKqKujp11jdJvdsCyEtm887GXY1M2YFJhhdw" />
+                            <div
+                                class="absolute top-2 right-2 bg-primary text-white text-xs font-bold px-2 py-1 uppercase tracking-wider">
+                                Chất Xúc Tác</div>
+                        </div>
+                        <div class="p-6 flex-1 flex flex-col">
+                            <span class="text-primary font-bold text-sm tracking-widest mb-2 block">26 Tháng 4,
+                                1986</span>
+                            <h3 class="font-display text-2xl text-white mb-3">01:23:45</h3>
+                            <p class="text-sm text-gray-400 mb-4 leading-relaxed line-clamp-4">
+                                Lò phản ứng số 4 tại Nhà máy Điện hạt nhân Chernobyl phát nổ. Phản ứng ban đầu của Liên
+                                Xô là chối bỏ và giữ bí mật, tạo ra tiền lệ về sự che giấu làm xói mòn niềm tin của công
+                                chúng.
+                            </p>
+                            <div
+                                class="mt-auto flex items-center text-xs uppercase tracking-wider text-gray-500 group-hover:text-primary transition">
+                                <span>Đọc Phân Tích</span>
+                                <span class="material-icons text-sm ml-1">arrow_forward</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div
+                        class="hidden lg:block absolute top-[calc(50%-5px)] left-1/2 -translate-x-1/2 w-3 h-3 bg-primary rounded-full border-2 border-background-light z-20">
+                    </div>
+                </div>
+                <div class="snap-center shrink-0 w-80 md:w-96 relative group cursor-pointer mt-12 lg:mt-32">
+                    <div
+                        class="hidden lg:block absolute top-[calc(0%-40px)] left-1/2 -translate-x-1/2 h-10 w-px bg-gray-600 border-l border-dashed border-gray-600">
+                    </div>
+                    <div
+                        class="bg-surface-light border border-gray-800 shadow-lg hover:shadow-red-900/20 transition-all duration-300 transform hover:-translate-y-1 rounded-sm overflow-hidden h-full flex flex-col">
+                        <div class="h-48 overflow-hidden relative">
+                            <img alt="Liquidators cleaning the roof"
+                                class="w-full h-full object-cover grayscale brightness-75 contrast-125 group-hover:grayscale-0 group-hover:brightness-100 transition duration-500"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5-cNajT9gNbuOB6UouJtmYy43lQDH_g9Y4h7KhnphmZubEa3QsM3I2ruk_OxxINEq5nypYZFRq-ol1I-D3RPMxo7fYefnbUFheVMhgGa40uBKTNvDI5nLJVuoe_X9m9yMfRNmOt1D6aHjBEETno-XuMRtnJryaTZ6jsUUnoIXx00orPAGDV8M_XfgcvQYjbf0VOzKj6stpHc3_WErL2HYRsjYREka3KHIYZR5u56qqln1ahK3KosemP4Ia5b1qJxkgCzNS3NjKiU" />
+                        </div>
+                        <div class="p-6 flex-1 flex flex-col">
+                            <span class="text-gray-500 font-bold text-sm tracking-widest mb-2 block">Mùa Hè 1986</span>
+                            <h3 class="font-display text-2xl text-white mb-3">Những Robot Sinh Học</h3>
+                            <p class="text-sm text-gray-400 mb-4 leading-relaxed line-clamp-4">
+                                Hơn 600.000 "người thanh trừng" (liquidators) được huy động để dọn dẹp phóng xạ. Chi phí
+                                kinh tế khổng lồ và tổn thất nhân mạng bắt đầu làm căng thẳng nền kinh tế và quân sự
+                                Liên Xô.
+                            </p>
+                            <div
+                                class="mt-auto flex items-center text-xs uppercase tracking-wider text-gray-500 group-hover:text-primary transition">
+                                <span>Xem Hồ Sơ Nhân Sự</span>
+                                <span class="material-icons text-sm ml-1">arrow_forward</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div
+                        class="hidden lg:block absolute -top-[46px] left-1/2 -translate-x-1/2 w-3 h-3 bg-gray-600 rounded-full border-2 border-background-light z-20">
+                    </div>
+                </div>
+                <div class="snap-center shrink-0 w-80 md:w-96 relative group cursor-pointer">
+                    <div
+                        class="bg-surface-light border border-gray-800 shadow-lg hover:shadow-red-900/20 transition-all duration-300 transform hover:-translate-y-1 rounded-sm overflow-hidden h-full flex flex-col">
+                        <div class="h-48 overflow-hidden relative">
+                            <img alt="Painting depicting historical tragedy"
+                                class="w-full h-full object-cover grayscale brightness-75 contrast-125 group-hover:grayscale-0 group-hover:brightness-100 transition duration-500"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTSxfTDjc4JpQKYF6HdOBbnRRQQcU88v2OkxAp_6_XtvoOGETncK4iyrM9MZRj_oShHHYdFOnmosus8l7W88Z0V5QBax4NsbSCp_0s3hxLptt4bUr9XK9b7WST4j2L4ItLhcMPiMFxPW1T5sakIfS0n9lOVfORApTMCwWpv1cLdVTVQ8hJqz70Ib9FmKx3qz9wLerdsYCgl1ae8nzd6sl0RF2bHLKk_ZsacJ2pouX4HhFw8sGYNtuYMrKXAgb-nUaUoEoKfoqi7Ws" />
+                            <div
+                                class="absolute top-2 right-2 bg-gray-900 text-white text-xs font-bold px-2 py-1 uppercase tracking-wider border border-gray-700">
+                                Thay Đổi Chính Sách</div>
+                        </div>
+                        <div class="p-6 flex-1 flex flex-col">
+                            <span class="text-gray-500 font-bold text-sm tracking-widest mb-2 block">1987 - 1988</span>
+                            <h3 class="font-display text-2xl text-white mb-3">Sự Minh Bạch Bắt Buộc</h3>
+                            <p class="text-sm text-gray-400 mb-4 leading-relaxed line-clamp-4">
+                                Không thể che giấu quy mô của thảm họa, Gorbachev buộc phải đẩy nhanh <em>Glasnost</em>
+                                (công khai hóa). Những người chỉ trích cho rằng Chernobyl đã khiến sự bí mật của chế độ
+                                cũ không thể duy trì.
+                            </p>
+                            <div
+                                class="mt-auto flex items-center text-xs uppercase tracking-wider text-gray-500 group-hover:text-primary transition">
+                                <span>Đọc Tuyên Bố Của Gorbachev</span>
+                                <span class="material-icons text-sm ml-1">arrow_forward</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div
+                        class="hidden lg:block absolute top-[calc(50%-5px)] left-1/2 -translate-x-1/2 w-3 h-3 bg-gray-600 rounded-full border-2 border-background-light z-20">
+                    </div>
+                </div>
+                <div class="snap-center shrink-0 w-80 md:w-96 relative group cursor-pointer mt-12 lg:mt-32">
+                    <div
+                        class="hidden lg:block absolute top-[calc(0%-40px)] left-1/2 -translate-x-1/2 h-10 w-px bg-gray-600 border-l border-dashed border-gray-600">
+                    </div>
+                    <div
+                        class="bg-surface-light border border-gray-800 shadow-lg hover:shadow-red-900/20 transition-all duration-300 transform hover:-translate-y-1 rounded-sm overflow-hidden h-full flex flex-col">
+                        <div class="h-48 overflow-hidden relative">
+                            <img alt="Abandoned Ferris Wheel in Pripyat"
+                                class="w-full h-full object-cover grayscale brightness-75 contrast-125 group-hover:grayscale-0 group-hover:brightness-100 transition duration-500"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaPisqxSYMB3d1oF2JRoDISndN3hq5-LAeMrcNMj0YaLsSFq-KIQc1qsIsMMKY1xWv6mlQY7G9tzO2TVRpjKnVuAhItu2_YZmg6igbsy0h02s1zSFCPQlm6elxr0tIAuBoy3QhDNSOy5C-7iY6nxTtLY19yX_65jv6aaOLhTdN_BWSvSBGi5XPe6k2VyajyguolVR6tisjXfn3TaP5jQY8ujfgK1EXhqJRTxTOgaoA1w5d62TLcS-JcogZWGkjqsHtTsQCgMQ4mco" />
+                        </div>
+                        <div class="p-6 flex-1 flex flex-col">
+                            <span class="text-primary font-bold text-sm tracking-widest mb-2 block">1989 - 1990</span>
+                            <h3 class="font-display text-2xl text-white mb-3">Chủ Nghĩa Dân Tộc Sinh Thái</h3>
+                            <p class="text-sm text-gray-400 mb-4 leading-relaxed line-clamp-4">
+                                Các cuộc biểu tình chống lại cách xử lý vụ Chernobyl hợp nhất với các phong trào độc lập
+                                ở Ukraine và Belarus. Các mối quan tâm về môi trường trở thành đại diện an toàn cho việc
+                                tổ chức chính trị chống Liên Xô.
+                            </p>
+                            <div
+                                class="mt-auto flex items-center text-xs uppercase tracking-wider text-gray-500 group-hover:text-primary transition">
+                                <span>Xem Bản Đồ Biểu Tình</span>
+                                <span class="material-icons text-sm ml-1">arrow_forward</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div
+                        class="hidden lg:block absolute -top-[46px] left-1/2 -translate-x-1/2 w-3 h-3 bg-gray-600 rounded-full border-2 border-background-light z-20">
+                    </div>
+                </div>
+                <div class="snap-center shrink-0 w-80 md:w-96 relative group cursor-pointer">
+                    <div
+                        class="bg-surface-light border border-gray-800 shadow-lg hover:shadow-red-900/20 transition-all duration-300 transform hover:-translate-y-1 rounded-sm overflow-hidden h-full flex flex-col">
+                        <div class="h-48 overflow-hidden relative">
+                            <img alt="Soviet Flag Lowered"
+                                class="w-full h-full object-cover grayscale brightness-75 contrast-125 group-hover:grayscale-0 group-hover:brightness-100 transition duration-500"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-uptchBQI48YfJdLj6-97nGMFwh5pqKBYwcVWzFt6aNqiN_qzkBwtkUBu8xl2eVCLSoh4BC-6Y9ENBtb1JsFuY5VcKeNQvYD-uJDLGlXA5lR-L6HzmU0aA7Dmmfv9OLc021qtNxC0y3WKFIRogfNmqeoEdTha3_1Iqgzbye7hZKi_1B4ha7XA7r7_4jHkpWBfPWqQHn6QcGMTwgHFG4TUb_kV439i0f0O4nqnokdiz-PfFKiH0F5PK_0HmQdGffvx5-UoylpR3VY" />
+                            <div
+                                class="absolute top-2 right-2 bg-primary text-white text-xs font-bold px-2 py-1 uppercase tracking-wider">
+                                Kết Cục</div>
+                        </div>
+                        <div class="p-6 flex-1 flex flex-col">
+                            <span class="text-primary font-bold text-sm tracking-widest mb-2 block">25 Tháng 12,
+                                1991</span>
+                            <h3 class="font-display text-2xl text-white mb-3">Sự Tan Rã</h3>
+                            <p class="text-sm text-gray-400 mb-4 leading-relaxed line-clamp-4">
+                                Liên Xô chính thức tan rã. Nhiều thập kỷ sau, Gorbachev sẽ tuyên bố rằng Chernobyl "có
+                                lẽ là nguyên nhân thực sự dẫn đến sự sụp đổ của Liên Xô."
+                            </p>
+                            <div
+                                class="mt-auto flex items-center text-xs uppercase tracking-wider text-gray-500 group-hover:text-primary transition">
+                                <span>Đọc Báo Cáo Cuối Cùng</span>
+                                <span class="material-icons text-sm ml-1">arrow_forward</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div
+                        class="hidden lg:block absolute top-[calc(50%-5px)] left-1/2 -translate-x-1/2 w-3 h-3 bg-primary rounded-full border-2 border-background-light z-20">
+                    </div>
+                </div>
+                <div class="snap-center shrink-0 w-12"></div>
+            </div>
+            <div
+                class="hidden lg:flex absolute top-1/2 -translate-y-1/2 w-full justify-between pointer-events-none px-4">
+                <button
+                    class="pointer-events-auto bg-black/50 border border-gray-600 rounded-full p-2 shadow-lg hover:bg-red-900/30 transition backdrop-blur-sm">
+                    <span class="material-icons text-gray-300">chevron_left</span>
+                </button>
+                <button
+                    class="pointer-events-auto bg-black/50 border border-gray-600 rounded-full p-2 shadow-lg hover:bg-red-900/30 transition backdrop-blur-sm">
+                    <span class="material-icons text-gray-300">chevron_right</span>
+                </button>
+            </div>
+        </div>
+        <section class="mt-24 grid md:grid-cols-2 gap-12 items-center border-t border-gray-800 pt-16">
+            <div class="relative">
+                <div class="absolute -top-4 -left-4 w-24 h-24 border-t-2 border-l-2 border-primary opacity-50"></div>
+                <img alt="Hospital scene"
+                    class="w-full rounded-sm grayscale brightness-75 hover:grayscale-0 hover:brightness-100 transition duration-700 shadow-2xl"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1pGfjrOIOlLYe67inJg-i5a5EDlWxPYYjQCtEcGUcdUg_-YCI6vE9DQc9Q99kHGB4-xouNWPAj9L9aUMfyYaa2VBo_wO40UfLpr2Ugg0cvcMUCbpypSpW6IAsDrONt4nnJ0g9vipzZ65v0l-hb0CfIiMvmW1SY1LMWY1eaUgmcbT_CKeIZTenwQQ0eKocJ4r5AP4BC4CWWbGHFs1WDcRF8hfQRP79C0EfrAoey3pcDSD4_5jBXzlpeHpsvH0wfnq-VGOVHprjBxY" />
+                <div class="absolute -bottom-4 -right-4 w-24 h-24 border-b-2 border-r-2 border-primary opacity-50">
+                </div>
+            </div>
+            <div>
+                <span class="text-red-500 font-bold tracking-widest text-xs uppercase mb-2 block">Mục Lưu Trữ
+                    #8391</span>
+                <h2 class="font-display text-4xl text-white mb-6">Cái Giá Của Con Người</h2>
+                <p class="text-gray-400 mb-6 font-light leading-relaxed">
+                    Những nạn nhân trực tiếp của vụ nổ chỉ là sự khởi đầu. Lính cứu hỏa, công nhân nhà máy, và sau này
+                    là những người thanh trừng, phải đối mặt với mức độ phóng xạ chưa từng thấy. Sự bất lực của nhà nước
+                    trong việc bảo vệ công dân hoặc thậm chí thông báo sự thật cho họ đã phá vỡ khế ước xã hội giữa Đảng
+                    và người dân.
+                </p>
+                <blockquote class="border-l-4 border-primary pl-4 py-2 italic text-gray-400 mb-8 bg-surface-light">
+                    "Chúng tôi đã đưa họ đến đó như ném cát vào lửa."
+                </blockquote>
+                <button
+                    class="bg-primary text-white px-8 py-3 rounded hover:bg-red-800 transition font-mono uppercase text-sm tracking-widest border border-red-900 shadow-[0_0_15px_rgba(139,0,0,0.3)] hover:shadow-[0_0_25px_rgba(139,0,0,0.5)]">
+                    Truy Cập Hồ Sơ Giải Mật
+                </button>
+            </div>
+        </section>
+    </main>
+    <footer class="bg-black border-t border-gray-800 mt-20 py-12 px-4 relative z-10">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center text-center md:text-left">
+            <div class="mb-6 md:mb-0">
+                <h4 class="font-display text-xl text-white mb-2">Lưu Trữ Chernobyl</h4>
+                <p class="text-sm text-gray-500 font-mono">Lưu giữ lịch sử của vùng cấm.</p>
+            </div>
+            <div class="flex space-x-6 text-sm text-gray-400">
+                <a class="hover:text-primary transition" href="#">Nguồn</a>
+                <a class="hover:text-primary transition" href="#">Giới thiệu</a>
+                <a class="hover:text-primary transition" href="#">Liên hệ</a>
+            </div>
+        </div>
+        <div class="text-center mt-8 text-xs text-gray-600 font-mono">
+            © 2023 Góc Nhìn Lịch Sử. Tất cả tài liệu được sử dụng cho mục đích giáo dục.
+        </div>
+    </footer>
+
+    <a id="floating-next-btn" href="index4.html" class="fixed top-1/2 right-8 -translate-y-1/2 bg-primary hover:bg-red-700 text-white p-4 rounded-full shadow-lg transition-all duration-300 z-50 flex items-center justify-center group">
+        <span class="material-icons">arrow_forward</span>
+    </a>
+    <a id="floating-prev-btn" href="index2.html" class="fixed top-1/2 left-8 -translate-y-1/2 bg-gray-800 hover:bg-gray-700 text-white p-4 rounded-full shadow-lg transition-all duration-300 z-50 flex items-center justify-center group border border-gray-600">
+        <span class="material-icons">arrow_back</span>
+    </a>
+</body>
+
+</html>
+
+
+
+
+
+
+

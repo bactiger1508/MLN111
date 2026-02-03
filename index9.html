@@ -1,0 +1,342 @@
+﻿<!DOCTYPE html>
+<html class="dark" lang="vi">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Ẩn Dụ Ivan Bạo Chúa &amp; Hệ Thống - Phân Tích Văn Hóa Chernobyl</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&amp;family=Inter:wght@300;400;500;600&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#8a2424", // Blood Red
+                        secondary: "#7f1d1d",
+                        "background-dark": "#050505", // Nearly pure black
+                        "surface-dark": "#0f0f0f", // Very dark grey
+                        "text-dark": "#E2E8F0",
+                        "accent-glow": "#ff3333",
+                    },
+                    fontFamily: {
+                        display: ["'Playfair Display'", "serif"],
+                        body: ["'Inter'", "sans-serif"],
+                    },
+                    backgroundImage: {
+                        'spotlight': 'radial-gradient(circle at center, rgba(153, 27, 27, 0.15) 0%, rgba(0, 0, 0, 0) 70%)',
+                    }
+                },
+            },
+        };
+    </script>
+    <style>
+        .spotlight-container::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(139, 0, 0, 0.1) 0%, rgba(0, 0, 0, 0.8) 50%, rgba(0, 0, 0, 1) 80%);
+            pointer-events: none;
+            z-index: 10;
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+</head>
+
+<body class="bg-background-dark text-text-dark font-body antialiased transition-colors duration-300">
+
+    <header class="relative bg-black overflow-hidden h-[80vh] flex items-center justify-center">
+        <div class="absolute inset-0 bg-black/40 z-10 pointer-events-none"></div>
+        <div class="absolute inset-0 z-0">
+            <img alt="Detail of Ilya Repin's Ivan the Terrible and His Son Ivan"
+                class="w-full h-full object-cover object-top opacity-60 mix-blend-overlay scale-110"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPeqtoctrmSCXTZB-664-Y8CJdxPWigFmvNp00c4tt9esFRvOhG0H9-9NYuyDjWCaAGl1gSRPpwyF9dXrAJwYefYq7prq3eZRrzf7tXDklcgjtdBsOXOmGDaSyziSh_cFVVphotDoopGAt_n6soTDgg_V9Z8tZ_xeZqoLvWeGK_oxWbUJbPWvQzXCm4C40cs8BGV0ekvoABOTji_apwimH80-XYrzD_cghwO4-zkyAnGvYqQWMNqNVHZNvgW_9yHDjctCmZjAWLts" />
+            <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,_transparent_0%,_#050505_90%)]"></div>
+        </div>
+        <div class="relative z-20 max-w-4xl mx-auto px-4 text-center">
+            <span class="text-primary font-bold tracking-[0.3em] uppercase text-sm mb-6 block drop-shadow-lg">Nghệ Thuật
+                Như Tấm Gương Lịch Sử</span>
+            <h1 class="font-display text-5xl md:text-7xl font-bold mb-8 leading-tight text-white drop-shadow-2xl">
+                Ẩn Dụ Về<br /> <span class="text-primary">Sự Sát Nhi</span>
+            </h1>
+            <div class="relative inline-block">
+                <span
+                    class="material-symbols-outlined text-4xl text-primary/50 absolute -top-6 -left-8">format_quote</span>
+                <p
+                    class="text-xl md:text-2xl text-gray-300 font-light italic leading-relaxed max-w-3xl mx-auto border-l-2 border-primary pl-6 py-2 bg-black/30 backdrop-blur-sm">
+                    "Cái giá của những lời nói dối là gì? Không phải là chúng ta sẽ nhầm lẫn chúng với sự thật. Mối nguy
+                    hiểm thực sự là nếu chúng ta nghe đủ những lời nói dối, thì chúng ta sẽ không còn nhận ra sự thật
+                    nữa."
+                </p>
+            </div>
+        </div>
+        <div
+            class="absolute bottom-10 left-1/2 transform -translate-x-1/2 flex flex-col items-center animate-bounce z-10 opacity-70">
+            <span class="material-icons text-primary/70 text-3xl">expand_more</span>
+        </div>
+    </header>
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 bg-background-dark relative">
+        <div class="absolute top-0 left-0 right-0 h-64 bg-gradient-to-b from-black to-transparent pointer-events-none">
+        </div>
+        <div class="relative z-10 flex items-center text-sm text-gray-500 mb-12 border-b border-gray-800 pb-4">
+            <a class="hover:text-primary transition-colors" href="#">Trang Chủ</a>
+            <span class="mx-2 text-gray-700">/</span>
+            <a class="hover:text-primary transition-colors" href="#">Phân Tích</a>
+            <span class="mx-2 text-gray-700">/</span>
+            <span class="text-primary font-medium">Ivan Bạo Chúa</span>
+        </div>
+        <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-12">
+            <aside class="lg:col-span-3 space-y-8">
+                <div
+                    class="bg-surface-dark p-6 rounded border border-red-900/20 shadow-[0_0_15px_rgba(153,27,27,0.05)]">
+                    <h3
+                        class="font-display font-bold text-lg mb-4 text-primary border-b border-gray-800 pb-2 inline-block">
+                        Chi Tiết Tác Phẩm</h3>
+                    <dl class="space-y-4 text-sm text-gray-300">
+                        <div>
+                            <dt class="text-gray-500 text-xs uppercase tracking-wider">Tên Tác Phẩm</dt>
+                            <dd class="font-medium mt-1 font-display italic">Ivan Bạo Chúa và con trai Ivan vào ngày 16
+                                tháng 11 năm 1581</dd>
+                        </div>
+                        <div>
+                            <dt class="text-gray-500 text-xs uppercase tracking-wider">Họa Sĩ</dt>
+                            <dd class="font-medium mt-1">Ilya Repin</dd>
+                        </div>
+                        <div>
+                            <dt class="text-gray-500 text-xs uppercase tracking-wider">Năm</dt>
+                            <dd class="font-medium mt-1">1885</dd>
+                        </div>
+                        <div>
+                            <dt class="text-gray-500 text-xs uppercase tracking-wider">Phong Cách</dt>
+                            <dd class="font-medium mt-1">Hiện thực, Tranh lịch sử</dd>
+                        </div>
+                    </dl>
+                </div>
+                <div
+                    class="bg-surface-dark p-6 rounded border border-red-900/20 shadow-[0_0_15px_rgba(153,27,27,0.05)]">
+                    <h3
+                        class="font-display font-bold text-lg mb-4 text-primary border-b border-gray-800 pb-2 inline-block">
+                        Chủ Đề Liên Quan</h3>
+                    <ul class="space-y-3 text-sm text-gray-300">
+                        <li
+                            class="flex items-center group cursor-pointer hover:bg-white/5 p-2 -mx-2 rounded transition-colors">
+                            <span
+                                class="material-symbols-outlined text-primary text-base mr-2 group-hover:translate-x-1 transition-transform">chevron_right</span>
+                            <span class="group-hover:text-primary transition-colors">Bạo Lực Nhà Nước</span>
+                        </li>
+                        <li
+                            class="flex items-center group cursor-pointer hover:bg-white/5 p-2 -mx-2 rounded transition-colors">
+                            <span
+                                class="material-symbols-outlined text-primary text-base mr-2 group-hover:translate-x-1 transition-transform">chevron_right</span>
+                            <span class="group-hover:text-primary transition-colors">Chấn Thương Thế Hệ</span>
+                        </li>
+                        <li
+                            class="flex items-center group cursor-pointer hover:bg-white/5 p-2 -mx-2 rounded transition-colors">
+                            <span
+                                class="material-symbols-outlined text-primary text-base mr-2 group-hover:translate-x-1 transition-transform">chevron_right</span>
+                            <span class="group-hover:text-primary transition-colors">Cái Giá Của Quyền Lực</span>
+                        </li>
+                    </ul>
+                </div>
+            </aside>
+            <article class="lg:col-span-9 space-y-12">
+                <section class="prose prose-invert prose-lg max-w-none">
+                    <p class="lead text-2xl font-display text-gray-200 leading-relaxed border-l-4 border-primary pl-6">
+                        Trong những hành lang ám ảnh của Phòng trưng bày Tretyakov treo một bức tranh gào thét trong sự
+                        im lặng vĩnh cửu. Kiệt tác của Ilya Repin không chỉ là một ghi chép lịch sử, mà là một tấm gương
+                        tiên tri phản chiếu bi kịch lặp lại của lịch sử Nga: nhà nước ăn mòn tương lai của chính mình.
+                    </p>
+                </section>
+                <section
+                    class="bg-surface-dark p-8 rounded border border-red-900/20 shadow-2xl relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-full blur-3xl -mr-16 -mt-16">
+                    </div>
+                    <h2 class="font-display text-3xl font-bold mb-8 text-center text-white relative z-10">Tiếng Vọng Thị
+                        Giác: <span class="text-primary">Tranh Vẽ</span> vs. <span class="text-primary">Thực Tại</span>
+                    </h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-start">
+                        <div class="group relative">
+                            <div class="overflow-hidden rounded shadow-lg mb-4 aspect-[4/3] ring-1 ring-gray-800">
+                                <img alt="Ivan the Terrible and His Son Ivan painting by Ilya Repin"
+                                    class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 filter brightness-90 group-hover:brightness-100"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCDIlmJBNk_jzc3C7y8gWCkpUMcm0j1uuHld0wWCNuTC3dqlQWwpPUC7CbnbXPdRIph7BMOX_OIRHmeKLBlSo9u3M7vz_NW7jGYC-nO5X1VLX0aCIwXe2CuAWHuUq4sJSw3CuBIG530T74sS4XW4jJErorpwJHmIcmSyLPlh-EN6xTQ_JwHw23NF0Rb26G5eat5yOtqbb15D_n0AXJpNsIsz3Az47Lo5zByKmIXY-Uw8yhJJpmgHQ15Nw4GM93tyen5-dKfxOfsB8" />
+                            </div>
+                            <div class="flex justify-between items-start border-t border-gray-800 pt-4">
+                                <div>
+                                    <h4 class="font-bold text-lg text-white font-display">Tội Lỗi Nguyên Thủy</h4>
+                                    <p class="text-sm text-gray-400 mt-2">Repin nắm bắt khoảnh khắc hối hận tột cùng
+                                        ngay sau khi Ivan giáng đòn chí mạng vào người thừa kế. Đôi mắt nói lên nỗi kinh
+                                        hoàng tuyệt đối.</p>
+                                </div>
+                                <span
+                                    class="bg-primary/20 text-primary text-xs font-bold px-2 py-1 rounded ml-4">1885</span>
+                            </div>
+                        </div>
+                        <div class="group relative">
+                            <div class="overflow-hidden rounded shadow-lg mb-4 aspect-[4/3] ring-1 ring-gray-800">
+                                <img alt="Hospital scene from HBO Chernobyl showing radiation victim"
+                                    class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 filter brightness-75 hover:brightness-100 grayscale hover:grayscale-0 transition-all"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZlEz_bvfMrXf2cftDscGQw4xnsF03Kros00FWcpe92LYwqEsiZER5Lg_lsJJ5dRQgUwTysxVetsNhtsEzigv0ADVCp47shBiOH43rH2XQQIoHTksk20Pd1CgJizMkusrTA72mXiPPcaaLyDOCYJASTqi_8JpaT4uSc2myR41MG14b70E0HfyOaK3Sngt-A8_lZ9UNnWu23LRVj83wy42OsWkidZm4A0pcG6XBrOUY0A3qrcHh4fJn9ymcT2C0V8R6a2bNbGrqCnw" />
+                            </div>
+                            <div class="flex justify-between items-start border-t border-gray-800 pt-4">
+                                <div>
+                                    <h4 class="font-bold text-lg text-white font-display">Sự Hy Sinh Hiện Đại</h4>
+                                    <p class="text-sm text-gray-400 mt-2">Vasily Ignatenko hấp hối trong bệnh viện
+                                        Moscow. Sự phân rã của cơ thể phản chiếu sự phân rã đạo đức của hệ thống quan
+                                        liêu.</p>
+                                </div>
+                                <span
+                                    class="bg-red-900/30 text-red-500 text-xs font-bold px-2 py-1 rounded ml-4">1986</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section class="prose prose-invert max-w-none text-gray-300">
+                    <h3 class="text-primary font-display text-2xl">Ẩn Dụ Về Sự Sát Nhi (Filicide)</h3>
+                    <p>
+                        Cảnh tượng trong bức tranh của Repin—Ivan IV ôm chặt đứa con trai đang hấp hối, người mà ông vừa
+                        lỡ tay đánh trong một cơn thịnh nộ—đóng vai trò như một ẩn dụ mạnh mẽ cho cách Liên Xô xử lý
+                        thảm họa Chernobyl. Giống như Sa hoàng tự tay hủy hoại dòng dõi và tương lai triều đại của mình
+                        trong khoảnh khắc quyền lực mất kiểm soát, bộ máy Xô Viết đã hy sinh chính công dân của mình
+                        (những "đứa con") để bảo vệ ảo tưởng về sự hoàn hảo không thể sai lầm.
+                    </p>
+                    <p>
+                        Trong loạt phim ngắn của HBO, ngôn ngữ hình ảnh này được đan cài tinh tế vào cốt truyện. Cảnh
+                        những người dọn dẹp (liquidators), những người lính cứu hỏa và những người dân vô tội đối mặt
+                        với kẻ thù vô hình là một sự tái hiện chậm rãi cú đánh của Ivan. Nhà nước, với tư cách người cha
+                        quyền uy, đã giáng một vết thương chí mạng lên chính dân chúng của mình thông qua sự cẩu thả,
+                        bưng bít thông tin và việc đặt sĩ diện lên trên mạng sống con người.
+                    </p>
+                    <blockquote
+                        class="border-l-4 border-primary pl-6 italic text-gray-400 my-10 bg-surface-dark py-4 pr-4 rounded-r">
+                        "Bức tranh đã bị tấn công vào năm 1913 bởi một người mắc bệnh tâm thần, kẻ đã rạch nát khuôn mặt
+                        của Ivan. Nó lại bị tấn công một lần nữa vào năm 2018. Hình ảnh người cha giết con quá đau đớn,
+                        và có lẽ quá chân thực, để tâm thức quốc gia có thể đối diện một cách bình thản."
+                    </blockquote>
+                    <p>
+                        Sự so sánh còn vượt xa những tương đồng về mặt hình ảnh. Biểu cảm của Ivan là sự nhận thức đột
+                        ngột, kinh hoàng về những gì mình đã gây ra. Trong <em>Chernobyl</em>, Legasov và Shcherbina đại
+                        diện cho nỗi kinh hoàng dần hiện rõ này—sự nhận ra rằng hệ thống mà họ phục vụ đã tạo ra một con
+                        quái vật đang ăn mòn chính họ. "Cái giá của sự dối trá" chính là máu của người con.
+                    </p>
+                </section>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 my-12">
+                    <div class="relative group overflow-hidden rounded h-56 ring-1 ring-gray-800">
+                        <img alt="Hospital patients playing cards in Chernobyl series"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 filter sepia-[0.3]"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAheVVwj1Mw87ybeifAhgiXX7ODjuJpNXu7cMgF7h9Hw-r3XLhL1VXiHyEHhcV_ckEWnjMB-hminObvWTIMtexfGwzRMgLonW-Rfll1OJNJUx50Mv6amRII3uaYg9ZsrRlVZTCLWHPvxU2H4VBcbgAKK1dnIIZ3B5MeMvmzmfT9dXeKUeTLYCT7BoMuHPgwdOHFlI1oH5kCX3v1f-fSR_qm_T0OP19-ayITqO9wtnwy-E_diSKT8Km5rQnE8sFVwxB5dsyuqhZk_lI" />
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-primary/90 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                            <span class="text-white font-display text-lg">Sự ngây thơ trước khi sụp đổ</span>
+                        </div>
+                    </div>
+                    <div class="relative group overflow-hidden rounded h-56 ring-1 ring-gray-800">
+                        <img alt="Ferris wheel in Pripyat"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 filter grayscale contrast-125"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUL5sG7padeb3WE1xBU5OgN0YMC732-imZO1x8i8_qDEmoZV9luwYqjt5q53MT34lUkJPn25kj5jOmJShCmp1ityPPIdnYIf5Wbn-K2qQ6vwf_TflxQgmlusCPc1_E9JKzx7IW4Obv3QSN41kqUpOiGwJdLMikOIo3C9ga0mR7XB7EaWBLeiDdjnITCjv71st8mF3HDNhb0tYzVQW8OYZXbxQpgzfffL3SENARJrTcbL7IxAf8pTZb3_b9L-QLzyLbmzQE1ynCB0A" />
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-primary/90 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                            <span class="text-white font-display text-lg">Tương lai bị bỏ hoang</span>
+                        </div>
+                    </div>
+                    <div class="relative group overflow-hidden rounded h-56 ring-1 ring-gray-800">
+                        <img alt="Chernobyl HBO poster with smoke"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 filter brightness-75"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzcSEPbUX9aA6pF5ulCqPixZepAyAvoviXbMLZxgATSvDTcI-8GM8msKDcRZguEOrcyqQhLlOOFksQp7-Z4jWJQUJNdqJF0L6hFcLdVoc4CW_u4Ub0bAU-zc7h46ZtgL07EC7IyvSQA3kvsY-dVY5piq0iW5F_DZ4IrvyCCDlXPqIaqlBSiwlpCv34jHEuv34zjE3wxqMgRXwSPd7AmFB35JxOBoVoWcZG3EdnQYLzoZaOKpwdkzJ1Qf5EVNZgN1vnfoh9G5waZt8" />
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-primary/90 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                            <span class="text-white font-display text-lg">Hậu quả sừng sững</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="border-t border-gray-800 pt-10 mt-12 flex justify-between items-center text-sm">
+                    <a class="flex items-center text-gray-500 hover:text-primary transition-colors group" href="#">
+                        <span
+                            class="material-symbols-outlined mr-3 group-hover:-translate-x-1 transition-transform">arrow_back</span>
+                        <div>
+                            <div class="text-xs uppercase tracking-widest text-gray-600">Phân Tích Trước</div>
+                            <div class="font-display font-medium text-lg text-gray-300 group-hover:text-white mt-1">Cây
+                                Cầu Tử Thần</div>
+                        </div>
+                    </a>
+                    <a class="flex items-center text-right text-gray-500 hover:text-primary transition-colors group"
+                        href="#">
+                        <div>
+                            <div class="text-xs uppercase tracking-widest text-gray-600">Phân Tích Tiếp</div>
+                            <div class="font-display font-medium text-lg text-gray-300 group-hover:text-white mt-1">Lời
+                                Tiên Tri Ngôi Sao Ngải Cứu</div>
+                        </div>
+                        <span
+                            class="material-symbols-outlined ml-3 group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                    </a>
+                </div>
+            </article>
+        </div>
+    </main>
+    <footer class="bg-black border-t border-red-900/30 py-16 relative">
+        <div
+            class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-primary/5 via-black to-black pointer-events-none">
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+                <div class="col-span-1 md:col-span-2">
+                    <div class="flex items-center mb-6">
+                        <span class="material-symbols-outlined text-primary mr-2 text-3xl">history_edu</span>
+                        <span class="font-display font-bold text-2xl tracking-wide text-gray-200">Hồ Sơ Chernobyl</span>
+                    </div>
+                    <p class="text-gray-500 text-sm max-w-sm leading-relaxed">
+                        Một dự án giáo dục dành riêng cho việc bảo tồn ký ức và tìm hiểu những tác động văn hóa sâu sắc
+                        của thảm họa năm 1986.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-xs uppercase tracking-[0.2em] mb-6 text-primary">Mục Lục</h4>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li><a class="hover:text-white hover:translate-x-1 transition-all inline-block" href="#">Dòng
+                                Thời Gian Lịch Sử</a></li>
+                        <li><a class="hover:text-white hover:translate-x-1 transition-all inline-block" href="#">Dữ Liệu
+                                Khoa Học</a></li>
+                        <li><a class="hover:text-white hover:translate-x-1 transition-all inline-block" href="#">Tác
+                                Động Văn Hóa</a></li>
+                        <li><a class="hover:text-white hover:translate-x-1 transition-all inline-block" href="#">Câu
+                                Chuyện Người Sống Sót</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-xs uppercase tracking-[0.2em] mb-6 text-primary">Kết Nối</h4>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li><a class="hover:text-white hover:translate-x-1 transition-all inline-block" href="#">Về Dự
+                                Án</a></li>
+                        <li><a class="hover:text-white hover:translate-x-1 transition-all inline-block" href="#">Liên
+                                Hệ</a></li>
+                        <li><a class="hover:text-white hover:translate-x-1 transition-all inline-block" href="#">Bản
+                                Tin</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-16 pt-8 border-t border-gray-900 text-center text-xs text-gray-600">
+                © 2023 Dự Án Phân Tích Văn Hóa Chernobyl. Chỉ Sử Dụng Cho Mục Đích Giáo Dục.
+            </div>
+        </div>
+    </footer>
+
+    <a id="floating-next-btn" href="index10.html"
+        class="fixed top-1/2 right-8 -translate-y-1/2 bg-primary hover:bg-red-700 text-white p-4 rounded-full shadow-lg transition-all duration-300 z-50 flex items-center justify-center group">
+        <span class="material-icons">arrow_forward</span>
+    </a>
+    <a id="floating-prev-btn" href="index8.html"
+        class="fixed top-1/2 left-8 -translate-y-1/2 bg-gray-800 hover:bg-gray-700 text-white p-4 rounded-full shadow-lg transition-all duration-300 z-50 flex items-center justify-center group border border-gray-600">
+        <span class="material-icons">arrow_back</span>
+    </a>
+</body>
+
+</html>

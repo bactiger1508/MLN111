@@ -1,0 +1,292 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Hình Hài Của Phóng Xạ - Chernobyl</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#8a2424", // Sulfur Yellow - Vàng lưu huỳnh độc hại
+                        "background-light": "#f0f0f0",
+                        "background-dark": "#020611", // Deep Blue Black - Xanh đen thẫm
+                        "surface-dark": "#0B1221", // Dark blue-grey surface
+                        "surface-light": "#ffffff",
+                    },
+                    fontFamily: {
+                        display: ["'Cinzel'", "serif"],
+                        body: ["'Inter'", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "2px",
+                    },
+                    boxShadow: {
+                        'toxic': '0 0 15px -3px rgba(226, 245, 34, 0.15)',
+                        'toxic-hover': '0 0 25px -5px rgba(226, 245, 34, 0.3)',
+                    }
+                },
+            },
+        };
+    </script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&amp;family=Inter:wght@300;400;600&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+    <style>
+        .glitch-text {
+            position: relative;
+        }
+
+        .glitch-text::before,
+        .glitch-text::after {
+            content: attr(data-text);
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet" />
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark text-gray-800 dark:text-gray-300 font-body transition-colors duration-500 min-h-screen flex flex-col">
+        
+    <header class="relative py-24 lg:py-40 overflow-hidden">
+        <div class="absolute inset-0 bg-blue-900/10 dark:bg-blue-950/30 pointer-events-none z-10"></div>
+        <div
+            class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1605218457298-634e2c2b339f?q=80&amp;w=2670&amp;auto=format&amp;fit=crop')] bg-cover bg-center opacity-10 dark:opacity-20 pointer-events-none grayscale mix-blend-multiply">
+        </div>
+        <div class="relative max-w-5xl mx-auto px-4 text-center z-20">
+            <h1 class="font-display text-4xl md:text-6xl font-bold text-black dark:text-white mb-6 tracking-wider leading-tight drop-shadow-lg"
+                data-text="KẺ THÙ VÔ HÌNH">
+                HÌNH HÀI CỦA <span class="text-primary animate-pulse">PHÓNG XẠ</span>
+            </h1>
+            <p class="max-w-3xl mx-auto text-lg md:text-xl text-gray-700 dark:text-gray-400 font-light italic">
+                "Chúng ta đang chiến đấu với một kẻ thù vô hình. Nó không hình hài, không âm thanh, không mùi vị. Nhưng
+                nó nuốt chửng mọi thứ trên đường đi, biến sự tồn tại thành hư vô."
+            </p>
+            <div class="w-16 h-1 bg-primary mx-auto mt-10 shadow-[0_0_10px_rgba(226,245,34,0.6)]"></div>
+        </div>
+    </header>
+    <main class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+            <article
+                class="group relative bg-surface-light dark:bg-surface-dark border border-gray-200 dark:border-gray-800 overflow-hidden shadow-lg hover:shadow-toxic-hover dark:shadow-none hover:border-primary transition-all duration-500">
+                <div class="aspect-[4/5] overflow-hidden relative">
+                    <div
+                        class="absolute inset-0 bg-primary/20 group-hover:bg-transparent transition-colors z-10 pointer-events-none mix-blend-overlay">
+                    </div>
+                    <img alt="Historical painting depicting anguish and physical decay"
+                        class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 grayscale-[50%] group-hover:grayscale-0"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCC9DQQK87TWWo6Y8raGXHx93bq5jDri_aJx90nAuOlrXw_XJQnAVRzp6y8kyIo2UtHpXJX_jV4HPu2HMovmknRdE7_PqQpOhcL3ISXjZr13Sq7qinidPATp7ym8hCgJ3mrFxGpxQJG2vbIE-c8kqk3SaFWwjmWw5KW8--JbWWbkNMjc5bW4H_ODmF0HPA2TJ0xgng7TSerJfxgzNV-tlZRhPKvzm3brDJRzQRhce57gNtIn_TfJUGRICEe3JNtnGwocDggaVci5lA" />
+                </div>
+                <div class="p-8 relative">
+                    <h3
+                        class="font-display text-lg font-bold text-gray-900 dark:text-gray-100 mb-3 group-hover:text-primary transition-colors">
+                        Sự Sụp Đổ Của Vương Triều</h3>
+                    <p class="text-sm text-gray-500 dark:text-gray-400 mb-6 leading-relaxed">
+                        Sự phân rã của cấu trúc tế bào được ví như sự sụp đổ của một tòa tháp lý tưởng. Những tương đồng
+                        lịch sử về mất mát nhắc nhở rằng phóng xạ không chỉ cướp đi sinh mạng, mà còn cả di sản của
+                        nhiều thế hệ.
+                    </p>
+                    <blockquote class="text-xs border-l-2 border-primary pl-4 italic text-gray-600 dark:text-gray-500">
+                        "Cái giá của những lời nói dối là gì? Mối nguy thực sự là nếu nghe đủ lời nói dối, ta sẽ không
+                        còn nhận ra sự thật nữa."
+                    </blockquote>
+                </div>
+            </article>
+            <article
+                class="group relative bg-surface-light dark:bg-surface-dark border border-gray-200 dark:border-gray-800 overflow-hidden shadow-lg hover:shadow-toxic-hover dark:shadow-none hover:border-primary transition-all duration-500">
+                <div class="aspect-[4/5] overflow-hidden relative">
+                    <div
+                        class="absolute inset-0 bg-black/60 group-hover:bg-transparent transition-colors z-10 pointer-events-none mix-blend-multiply">
+                    </div>
+                    <img alt="Abstract representation of biological decay and skin lesions"
+                        class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 brightness-75 contrast-125 saturate-0 group-hover:saturate-50"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxDXZ0ptePfnVqdQRutDGyB90x8bSQFI9Sh9_LZ6cfJEqnQUrg0eHwXVkfCIltaj2rKtBIqNOxygGGXQHwJp4TCH3k3i8Cbo6FojJRvb7-Qglmvm9IZWU63aSPZV9C2SlbUta9_VPjrJl-eu3xLOBx9GbucfR8SHsTqpaKT2hYj0Utv1CYubEi-B1KRpVVy-7cHUn-1JXYtYLngj7S7uJpG5Y2RSbPsc_OiQFenwT1nK9wVUm5Cm0TEMZBtmI05U6-a36tmboZjnM" />
+                </div>
+                <div class="p-8 relative">
+                    <h3
+                        class="font-display text-lg font-bold text-gray-900 dark:text-gray-100 mb-3 group-hover:text-primary transition-colors">
+                        Cấu Trúc Tế Bào Tan Rã</h3>
+                    <p class="text-sm text-gray-500 dark:text-gray-400 mb-6 leading-relaxed">
+                        Cơ thể quay lưng lại với chính nó. DNA tháo xoắn. Một sự diễn giải nghệ thuật đầy ám ảnh về sự
+                        nhiễm độc, nơi bản thiết kế của sự sống bị xóa sổ bởi ngọn lửa vô hình từ lõi phản ứng.
+                    </p>
+                    <blockquote class="text-xs border-l-2 border-primary pl-4 italic text-gray-600 dark:text-gray-500">
+                        "Nguyên tử là thứ khiến ta phải khiêm nhường. Nó là sự sáng tạo và hủy diệt gói gọn trong sự im
+                        lặng."
+                    </blockquote>
+                </div>
+            </article>
+            <article
+                class="group relative bg-surface-light dark:bg-surface-dark border border-gray-200 dark:border-gray-800 overflow-hidden shadow-lg hover:shadow-toxic-hover dark:shadow-none hover:border-primary transition-all duration-500">
+                <div class="aspect-[4/5] overflow-hidden relative">
+                    <div
+                        class="absolute inset-0 bg-blue-900/30 group-hover:bg-transparent transition-colors z-10 pointer-events-none mix-blend-color">
+                    </div>
+                    <img alt="Men in hospital gowns waiting"
+                        class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 grayscale contrast-125"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuAySnqdFx7oh0YXB7-4H1Uw-oMXmJpHQML_2ZQ0a-2g20s_pO985If5VW5JS1mX3Whes7wqtV4heMdqSesSq10EJ71IKrf8H6j8t5iMpeEP5KTYubb5BpFKQdd8fSzvYL-iMklug0zr2QZP2iCoKiAWfx-qTF9IeyyFcxMY0goTOrsDAZnNWKFJPFDke38PZ5fuYdGV1ZnqLtCmouRbBcwDen96keTNrQZjQiWNdb6LLQnQhNwkqWHka8gz1zm1J05yuYuAvxZ2MI8" />
+                </div>
+                <div class="p-8 relative">
+                    <h3
+                        class="font-display text-lg font-bold text-gray-900 dark:text-gray-100 mb-3 group-hover:text-primary transition-colors">
+                        Phòng Chờ Của Hư Vô</h3>
+                    <p class="text-sm text-gray-500 dark:text-gray-400 mb-6 leading-relaxed">
+                        Không hay biết về định mệnh, những người lính cứu hỏa chơi bài trong khi các liên kết sinh học
+                        dần đứt gãy. Một khoảnh khắc bình phàm mỏng manh trước sự kết thúc tất yếu.
+                    </p>
+                    <blockquote class="text-xs border-l-2 border-primary pl-4 italic text-gray-600 dark:text-gray-500">
+                        "Mỗi lời nói dối ta thốt ra đều mắc nợ sự thật. Sớm hay muộn món nợ đó cũng phải trả."
+                    </blockquote>
+                </div>
+            </article>
+            <article
+                class="group relative bg-surface-light dark:bg-surface-dark border border-gray-200 dark:border-gray-800 overflow-hidden shadow-lg hover:shadow-toxic-hover dark:shadow-none hover:border-primary transition-all duration-500">
+                <div class="aspect-[4/5] overflow-hidden relative">
+                    <img alt="Rusted ferris wheel in Pripyat"
+                        class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 sepia-[0.4] group-hover:sepia-0 grayscale"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFrhot-lF4BWoU9gZD2aPi3-X5206vcULqdKv-TJAop7FkpTtpHgl9k26G5i4VAHLASM43b6hiCzMKRTj3OY6TQcsqz_lNiqLP3YCrOYiwxRL75Z8tpM0miyuYGdnlUYa9tKmB4AgOdpTn2_VOkHKPXkJVQw_LqySlwifOyNlJqDHBKi_dU5YPA0GVNHs0B71o09zdprGl4uC8BLZkan3e2Ur63Mr0Ae2o2NYerTpUW9NPDq68BveLY5bZOKxPq6BFV6WBBB_U-4Q" />
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent opacity-60">
+                    </div>
+                </div>
+                <div class="p-8 relative">
+                    <h3
+                        class="font-display text-lg font-bold text-gray-900 dark:text-gray-100 mb-3 group-hover:text-primary transition-colors">
+                        Niềm Vui Rỗng Tuếch</h3>
+                    <p class="text-sm text-gray-500 dark:text-gray-400 mb-6 leading-relaxed">
+                        Biểu tượng của Pripyat. Vòng quay chưa bao giờ quay cho những đứa trẻ. Một bộ xương khổng lồ rỉ
+                        sét trong cơn gió nhiễm độc, gợi lên sự mỏng manh của con người trước thảm họa.
+                    </p>
+                    <blockquote class="text-xs border-l-2 border-primary pl-4 italic text-gray-600 dark:text-gray-500">
+                        "Không có sự hoảng loạn. Chỉ có một vị kim loại kỳ lạ trong không khí."
+                    </blockquote>
+                </div>
+            </article>
+            <article
+                class="group relative bg-surface-light dark:bg-surface-dark border border-gray-200 dark:border-gray-800 overflow-hidden shadow-lg hover:shadow-toxic-hover dark:shadow-none hover:border-primary transition-all duration-500">
+                <div class="aspect-[4/5] overflow-hidden relative">
+                    <div class="absolute inset-0 bg-primary/10 mix-blend-screen pointer-events-none"></div>
+                    <img alt="Smoke rising from an industrial chimney"
+                        class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 grayscale brightness-75 contrast-150"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhnWniAsHuP5PK29OWlZTyZ2h4lYltw-DIr2LZ5rhZIwJ94X-oTf_-xqGCMk72WfTl-XnNPuQPM7d2Sdys25sVNoaYed8svIF0kWXsUbfaQNb_3vdyZxklR1f47sj5VbwikpktAvWJFlkUZ-0_nrgdq3NHiTDxzxXP-2XcLqI11CQrS8xx0FkJYPG5K6tdqV-PFu0cLv2iwD3zrJv7FPTIjL2bXOsznYf-DuTXRfkiUmj_WsIAOsFBQlpowS6IJUBFxXcbgpXO9IE" />
+                </div>
+                <div class="p-8 relative">
+                    <h3
+                        class="font-display text-lg font-bold text-gray-900 dark:text-gray-100 mb-3 group-hover:text-primary transition-colors">
+                        Lõi Lò Mở Toang</h3>
+                    <p class="text-sm text-gray-500 dark:text-gray-400 mb-6 leading-relaxed">
+                        Làn khói thay đổi thế giới. Hình ảnh hóa đám mây hạt nhân trôi qua châu Âu, phớt lờ biên giới và
+                        ý thức hệ, mang theo cái chết vô hình.
+                    </p>
+                    <blockquote class="text-xs border-l-2 border-primary pl-4 italic text-gray-600 dark:text-gray-500">
+                        "Vấn đề không phải là nó có an toàn hay không. Vấn đề là nó có cần thiết hay không."
+                    </blockquote>
+                </div>
+            </article>
+            <article
+                class="group relative bg-surface-light dark:bg-surface-dark border border-gray-200 dark:border-gray-800 overflow-hidden shadow-lg hover:shadow-toxic-hover dark:shadow-none hover:border-primary transition-all duration-500">
+                <div class="aspect-[4/5] overflow-hidden relative">
+                    <div
+                        class="absolute inset-0 bg-blue-950/40 group-hover:bg-transparent transition-colors z-10 pointer-events-none">
+                    </div>
+                    <img alt="Figure in hazmat suit looking away"
+                        class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 brightness-75 grayscale"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCG3exhecBZ6ohGdSCnAC3izRZWVN0lji02nNQ23HXBrKHg0xtMFYGSFZeRV2S6DytWf0Zf2f-MbM_dZdKRvaLcXv2pkw-Sr6oKVIp5U9n3ctNb32UFWMrhxY0x6gnETAzCSO5VrpLFAYnR5Q5Dy2hQT5QJoJQI1GE5eZWjTsRA0LYESu2YsvmHJ85S0xCgbBriDKUK9Cw3TeQjd-XJJo_98Ue0bH04LYn_s3uO6b94ZIWMCgEgaPzoFTedtqEwrFrA467i-gtfCrY" />
+                </div>
+                <div class="p-8 relative">
+                    <h3
+                        class="font-display text-lg font-bold text-gray-900 dark:text-gray-100 mb-3 group-hover:text-primary transition-colors">
+                        Người Thanh Tẩy</h3>
+                    <p class="text-sm text-gray-500 dark:text-gray-400 mb-6 leading-relaxed">
+                        Bọc trong chì và cao su, họ bước vào địa ngục. Những anh hùng không mặt xúc dọn tàn tích của sự
+                        kiêu ngạo con người, hy sinh bản thân để cứu thế giới.
+                    </p>
+                    <blockquote class="text-xs border-l-2 border-primary pl-4 italic text-gray-600 dark:text-gray-500">
+                        "Chúng tôi đã làm những gì phải làm. Chúng tôi không đặt câu hỏi."
+                    </blockquote>
+                </div>
+            </article>
+        </div>
+    </main>
+    <section
+        class="bg-gray-100 dark:bg-surface-dark border-t border-gray-200 dark:border-gray-800 py-20 relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent to-black/20 pointer-events-none"></div>
+        <div class="max-w-4xl mx-auto px-4 text-center relative z-10">
+            <span class="material-icons text-5xl text-primary mb-6 animate-pulse">science</span>
+            <h2 class="font-display text-2xl md:text-3xl font-bold text-gray-900 dark:text-white mb-6">Về Triển Lãm Này
+            </h2>
+            <p class="text-gray-600 dark:text-gray-400 mb-10 leading-relaxed text-lg font-light">
+                Triển lãm kỹ thuật số này khám phá những tác động sinh lý và siêu hình sâu sắc của thảm họa Chernobyl
+                năm 1986. Bằng cách hòa quyện lịch sử với diễn giải nghệ thuật, chúng tôi tìm cách hình tượng hóa "kẻ
+                thù vô hình" — phóng xạ. Nó thách thức người xem đối mặt với sự mỏng manh của sinh học con người khi
+                đứng trước sức mạnh không thể kiểm soát của nguyên tử.
+            </p>
+            <button
+                class="bg-transparent border border-gray-400 dark:border-gray-600 text-gray-900 dark:text-white hover:bg-primary hover:border-primary hover:text-background-dark hover:shadow-[0_0_20px_rgba(226,245,34,0.5)] px-10 py-3 uppercase tracking-widest text-sm transition-all duration-300 font-bold">
+                Tìm Hiểu Khoa Học
+            </button>
+        </div>
+    </section>
+    <footer class="bg-background-light dark:bg-black border-t border-gray-300 dark:border-gray-900 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center">
+            <div class="flex items-center mb-6 md:mb-0">
+                <span
+                    class="font-display font-bold text-lg text-gray-900 dark:text-white tracking-widest uppercase">Chernobyl:
+                    <span class="text-primary">Hậu Quả</span></span>
+            </div>
+            <div class="flex space-x-6 text-sm text-gray-500 dark:text-gray-500">
+                <a class="hover:text-primary transition-colors" href="#">Quyền Riêng Tư</a>
+                <a class="hover:text-primary transition-colors" href="#">Điều Khoản</a>
+                <a class="hover:text-primary transition-colors" href="#">Ghi Công</a>
+            </div>
+            <div class="mt-6 md:mt-0 text-xs text-gray-400 dark:text-gray-600">
+                © 2023 Dự Án Hình Hài Phóng Xạ.
+            </div>
+        </div>
+    </footer>
+    <script>
+        // Simple dark mode toggle logic
+        const btn = document.getElementById('theme-toggle');
+        const html = document.documentElement;
+        // Check for saved user preference, if any, on load
+        if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            html.classList.add('dark');
+        } else {
+            html.classList.remove('dark');
+        }
+        btn.addEventListener('click', () => {
+            html.classList.toggle('dark');
+            if (html.classList.contains('dark')) {
+                localStorage.theme = 'dark';
+            } else {
+                localStorage.theme = 'light';
+            }
+        });
+    </script>
+
+    <a id="floating-next-btn" href="index6.html" class="fixed top-1/2 right-8 -translate-y-1/2 bg-primary hover:bg-red-700 text-white p-4 rounded-full shadow-lg transition-all duration-300 z-50 flex items-center justify-center group">
+        <span class="material-icons">arrow_forward</span>
+    </a>
+    <a id="floating-prev-btn" href="index4.html" class="fixed top-1/2 left-8 -translate-y-1/2 bg-gray-800 hover:bg-gray-700 text-white p-4 rounded-full shadow-lg transition-all duration-300 z-50 flex items-center justify-center group border border-gray-600">
+        <span class="material-icons">arrow_back</span>
+    </a>
+</body>
+
+</html>
+
+
+
+
+
+
+

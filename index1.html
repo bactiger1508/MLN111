@@ -1,0 +1,378 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Trang Chủ: Triết Học Chernobyl</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#8a2424", // Muted Soviet Red (Brick Red)
+                        "primary-hover": "#6b1b1b",
+                        "background-page": "#050505", // Deep Black
+                        "background-card": "#121212", // Charcoal
+                        "background-accent": "#1a1f26", // Dark Blue-ish Charcoal
+                        "text-main": "#e5e5e5",
+                        "text-muted": "#9ca3af",
+                        "glow-blue": "rgba(40, 60, 80, 0.5)",
+                    },
+                    fontFamily: {
+                        display: ["'Playfair Display'", "serif"],
+                        sans: ["'Inter'", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "2px", // Sharper, more brutalist feel
+                    },
+                    animation: {
+                        'fade-in-up': 'fadeInUp 1s ease-out',
+                        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    },
+                    keyframes: {
+                        fadeInUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                },
+            },
+        };
+    </script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,700;1,400&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <style>
+        .hero-overlay {
+            background: linear-gradient(180deg, rgba(5, 5, 5, 0.4) 0%, rgba(5, 5, 5, 0.8) 60%, rgba(5, 5, 5, 1) 100%);
+        }
+
+        .blue-glow-overlay {
+            background: radial-gradient(circle at 50% 50%, rgba(20, 30, 50, 0.4) 0%, rgba(5, 5, 5, 0.8) 100%);
+            mix-blend-mode: hard-light;
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #050505;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #333;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #8a2424;
+        }
+    </style>
+</head>
+
+<body class="bg-background-page text-text-main font-sans antialiased selection:bg-primary selection:text-white">
+
+    <header class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img alt="Lò phản ứng hạt nhân bị phá hủy trong bóng tối với ánh sáng xanh mờ ảo"
+                class="w-full h-full object-cover filter brightness-50 contrast-125 grayscale-[30%]"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlQ5sT8R-QDB6yYX_WKFzTWc382-p-eamFn6cHMq5V60jUcQam3YqGdROrQPx6unZYzgfYHuV3exzxO2LlG26udtH6s_juomUqljhTbDOju0zjj9AG8n9gS4JV84DM9ySG1bWnVXSrhnotBniI314aonthBXFto52YQjrxugpACasHauP0liGE-NWy9y3WJesGDgmhVyPVqZDpnJDXAq6dzTf-oXngg4vTEsXsrsBoh-SGnBjgU1J8O5jp_W-cMd9xTCCpZ82mXmY" />
+            <div class="absolute inset-0 bg-blue-900/30 mix-blend-overlay"></div>
+            <div class="absolute inset-0 hero-overlay"></div>
+            <div
+                class="absolute inset-0 bg-[radial-gradient(circle_at_center,_transparent_0%,_#050505_100%)] opacity-80">
+            </div>
+        </div>
+        <div class="relative z-10 text-center px-4 max-w-5xl mx-auto mt-16">
+            <h2 class="text-primary font-bold tracking-[0.3em] uppercase text-xs md:text-sm mb-6 animate-fade-in-up">Một
+                Nghiên Cứu Triết Học</h2>
+            <h1 class="font-display font-bold text-5xl md:text-7xl lg:text-8xl text-white mb-8 tracking-tighter leading-none drop-shadow-2xl animate-fade-in-up"
+                style="animation-delay: 0.2s;">
+                Giá Trị Của <br /> <span class="text-gray-400 italic font-serif">Những Lời Dối Trá</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-400 mb-12 max-w-2xl mx-auto font-light leading-relaxed animate-fade-in-up"
+                style="animation-delay: 0.4s;">
+                Khám phá sự tan rã của sự thật, sự sụp đổ của một đế chế và cái giá phải trả của con người cho hệ tư
+                tưởng dưới bóng tối của lò phản ứng.
+            </p>
+            <div class="animate-fade-in-up" style="animation-delay: 0.6s;">
+                <a class="inline-flex items-center justify-center px-10 py-4 border border-primary/50 text-base font-medium rounded-sm text-white bg-primary/20 hover:bg-primary transition-all duration-500 backdrop-blur-sm group"
+                    href="index2.html">
+                    Bắt Đầu Hành Trình
+                    <span
+                        class="material-symbols-outlined ml-2 group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                </a>
+            </div>
+        </div>
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 flex flex-col items-center animate-bounce z-10 opacity-70">
+            <span class="material-icons text-white text-3xl">expand_more</span>
+        </div>
+    </header>
+    <section class="py-24 bg-background-page border-b border-gray-900">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <span class="material-symbols-outlined text-5xl text-gray-700 mb-6 font-light">format_quote</span>
+            <p class="font-display text-2xl md:text-3xl italic text-gray-300 leading-relaxed font-light">
+                "Làm khoa học nghĩa là ngây thơ. Chúng ta quá tập trung tìm kiếm sự thật đến nỗi không nhận ra có bao
+                nhiêu kẻ không muốn ta tìm thấy nó."
+            </p>
+            <div class="h-px w-24 bg-gradient-to-r from-transparent via-primary to-transparent mx-auto mt-10"></div>
+            <p class="text-xs text-primary mt-4 uppercase tracking-widest font-semibold">- Valery Legasov</p>
+        </div>
+    </section>
+    <section class="py-24 bg-background-card" id="pillars">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-20">
+                <h2 class="font-display text-3xl md:text-5xl font-bold text-white mb-6">Giải Phẫu Một Thảm Họa</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto font-light text-lg">
+                    Thảm họa không chỉ đơn thuần là vấn đề kỹ thuật; nó là đỉnh điểm của những thất bại mang tính hệ
+                    thống bắt rễ sâu trong cấu trúc xã hội Xô Viết.
+                </p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-10">
+                <article
+                    class="group relative bg-[#0f0f0f] rounded border border-gray-800 hover:border-primary/50 transition-all duration-500 overflow-hidden">
+                    <div class="h-56 overflow-hidden relative">
+                        <div
+                            class="absolute inset-0 bg-primary/20 mix-blend-multiply z-10 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                        </div>
+                        <img alt="Tranh vẽ mô tả bi kịch lịch sử Nga và động lực quyền lực"
+                            class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-1000 filter grayscale brightness-75 group-hover:grayscale-0"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCS4iu7H70MwE8BR0kIYRjdGP-_pMQhb1AYTh6WHGKYOPOKAxSuNEVVeXLBw414M51j3wCOyROauZsxnjoNkXE97GHHN3cTrJrhFUAcFYR8woHK-sjQE-GRNwDW4tY7pTv4aPqj_f0cWFEqJFTT9EfYBu5RxXccTtb9RKPs1kVCj5kmTH0pw83outgrW1khnkqiADdLNPgJX3ZAeD2Zh4ZYv2SyEK0hJqE8UaRACMecOdItAfm__25nf-V_kCLkvzZ4Kyv0Hk0XDGU" />
+                    </div>
+                    <div class="p-8">
+                        <div
+                            class="absolute top-4 right-4 bg-primary/90 backdrop-blur text-white text-[10px] font-bold px-3 py-1 uppercase tracking-widest border border-red-900">
+                            Cột Trụ I</div>
+                        <h3
+                            class="font-display text-xl font-bold text-white mb-4 group-hover:text-primary transition-colors">
+                            Sự Tha Hóa Giai Cấp</h3>
+                        <p
+                            class="text-gray-500 text-sm leading-relaxed mb-8 border-l-2 border-gray-800 pl-4 group-hover:border-primary transition-colors">
+                            Hố sâu ngăn cách giữa giới tinh hoa và giai cấp vô sản. Cách thức hệ thống phân cấp nhà nước
+                            Xô Viết cô lập những người ra quyết định khỏi hậu quả mệnh lệnh của họ.
+                        </p>
+                        <a class="inline-flex items-center text-gray-300 hover:text-white text-xs font-bold uppercase tracking-wider transition-colors"
+                            href="#">
+                            Khám phá hệ thống <span
+                                class="material-symbols-outlined text-sm ml-2 group-hover:translate-x-1 transition-transform">arrow_right_alt</span>
+                        </a>
+                    </div>
+                </article>
+                <article
+                    class="group relative bg-[#0f0f0f] rounded border border-gray-800 hover:border-primary/50 transition-all duration-500 overflow-hidden">
+                    <div class="h-56 overflow-hidden relative">
+                        <div
+                            class="absolute inset-0 bg-primary/20 mix-blend-multiply z-10 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                        </div>
+                        <img alt="Vòng đu quay bị bỏ hoang ở Pripyat"
+                            class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-1000 filter grayscale brightness-75 group-hover:grayscale-0"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDiBjNKc_auWrZHrafVD4d7ubLmP_3qJQUdcE9v2ZsOdZ2GB_1lEy_m6I3kBmwrrNkCkj3aWC2nnvFwNi16uM4dhSpvYxUlrSynFxHItVB99VXKWImq7qAbMR_dLv_CnnQDtHwrIyenrxgbZbc6B52oatrwetfe06VrtChHuwH2zBVBzxPQih215Gm9czdRrSMqeBmXSHhwqqqWVIxxeTHO15HMzxyNS6rnZsKYK6i5s3aolG49f67Ys79md358OILKjq4RkYlvGmY" />
+                    </div>
+                    <div class="p-8">
+                        <div
+                            class="absolute top-4 right-4 bg-gray-800/90 backdrop-blur text-gray-300 text-[10px] font-bold px-3 py-1 uppercase tracking-widest border border-gray-700">
+                            Cột Trụ II</div>
+                        <h3
+                            class="font-display text-xl font-bold text-white mb-4 group-hover:text-primary transition-colors">
+                            Biến Đổi Kinh Tế - Xã Hội</h3>
+                        <p
+                            class="text-gray-500 text-sm leading-relaxed mb-8 border-l-2 border-gray-800 pl-4 group-hover:border-primary transition-colors">
+                            Sự trì trệ của kỷ nguyên Brezhnev gặp gỡ glasnost. Áp lực kinh tế nhằm đạt chỉ tiêu năng
+                            lượng đã thỏa hiệp các quy trình an toàn và đẩy nhanh tiến trình hủy diệt.
+                        </p>
+                        <a class="inline-flex items-center text-gray-300 hover:text-white text-xs font-bold uppercase tracking-wider transition-colors"
+                            href="#">
+                            Phân tích kinh tế <span
+                                class="material-symbols-outlined text-sm ml-2 group-hover:translate-x-1 transition-transform">arrow_right_alt</span>
+                        </a>
+                    </div>
+                </article>
+                <article
+                    class="group relative bg-[#0f0f0f] rounded border border-gray-800 hover:border-primary/50 transition-all duration-500 overflow-hidden">
+                    <div class="h-56 overflow-hidden relative">
+                        <div
+                            class="absolute inset-0 bg-primary/20 mix-blend-multiply z-10 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                        </div>
+                        <img alt="Bệnh nhân bệnh viện mặc đồ ngủ sọc đang chơi bài"
+                            class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-1000 filter grayscale brightness-75 group-hover:grayscale-0"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3dMOVmSyWCEgGEZgJkwvWrZ_O1MlvRYMcfK5kXCtIXPWln8fKUE1jQnzgLOpQhkWEDTS67gGOh0SZfKqNc_86DUvb2fa7Wwe8F7-reSRHBl5iiqJPAb7qq3WoUxkdCkclc_QrHWJmynOagF08Mbws8aOJJ7fLf6zkgqFzFiQenQG9i89pUZbZ8E0fyvjmYZLRCA0FTLgttdIUo5HHMr1yLTRwnwkRFoBSG--koOLHCFECcJOOsueiKUnuTeXSEleffL9RnayS0KY" />
+                    </div>
+                    <div class="p-8">
+                        <div
+                            class="absolute top-4 right-4 bg-gray-800/90 backdrop-blur text-gray-300 text-[10px] font-bold px-3 py-1 uppercase tracking-widest border border-gray-700">
+                            Cột Trụ III</div>
+                        <h3
+                            class="font-display text-xl font-bold text-white mb-4 group-hover:text-primary transition-colors">
+                            Sự Rạn Nứt Quốc Gia</h3>
+                        <p
+                            class="text-gray-500 text-sm leading-relaxed mb-8 border-l-2 border-gray-800 pl-4 group-hover:border-primary transition-colors">
+                            Khoảnh khắc Bức Màn Sắt rạn nứt. Thảm họa đã phơi bày sự bất lực của bộ máy trung ương, thổi
+                            bùng phong trào dân tộc, dẫn đến sự tan rã của Liên bang.
+                        </p>
+                        <a class="inline-flex items-center text-gray-300 hover:text-white text-xs font-bold uppercase tracking-wider transition-colors"
+                            href="#">
+                            Chứng kiến sụp đổ <span
+                                class="material-symbols-outlined text-sm ml-2 group-hover:translate-x-1 transition-transform">arrow_right_alt</span>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+    <section class="py-24 relative overflow-hidden bg-[#0a0a0a]">
+        <div class="absolute inset-0 opacity-5"
+            style="background-image: url('data:image/svg+xml,%3Csvg width=\'60\' height=\'60\' viewBox=\'0 0 60 60\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'none\' fill-rule=\'evenodd\'%3E%3Cg fill=\'%238a2424\' fill-opacity=\'1\'%3E%3Cpath d=\'M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z\'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E');">
+        </div>
+        <div class="max-w-5xl mx-auto px-4 relative z-10 text-center">
+            <div class="inline-block p-1 border border-primary/30 rounded-full mb-8">
+                <div class="w-2 h-2 bg-primary rounded-full animate-pulse"></div>
+            </div>
+            <h2 class="font-display text-3xl md:text-5xl font-bold mb-8 leading-tight text-white drop-shadow-lg">
+                "Mỗi lời nói dối chúng ta nói ra đều mắc nợ sự thật. Sớm hay muộn món nợ đó cũng phải trả."
+            </h2>
+            <div class="flex items-center justify-center space-x-4">
+                <div class="h-px w-10 bg-gray-700"></div>
+                <p class="text-sm md:text-base text-primary uppercase tracking-widest font-sans font-bold">V. Legasov
+                </p>
+                <div class="h-px w-10 bg-gray-700"></div>
+            </div>
+        </div>
+    </section>
+    <section class="py-20 bg-background-page">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12 border-b border-gray-900 pb-6">
+                <div>
+                    <h2 class="font-display text-3xl font-bold text-white">Phân Tích Gần Đây</h2>
+                    <p class="text-gray-500 mt-2 font-light">Các bài luận và phân tích triết học mới nhất.</p>
+                </div>
+                <a class="hidden md:inline-flex items-center text-gray-400 hover:text-white transition-colors font-medium text-sm mt-4 md:mt-0"
+                    href="#">
+                    Xem tất cả lưu trữ <span class="material-symbols-outlined ml-1 text-lg">arrow_forward</span>
+                </a>
+            </div>
+            <div class="space-y-6">
+                <div
+                    class="flex flex-col md:flex-row gap-8 bg-background-card p-0 md:pr-6 rounded border border-gray-800 hover:border-primary/40 transition-all duration-300 group overflow-hidden">
+                    <div class="w-full md:w-1/3 h-56 md:h-auto overflow-hidden">
+                        <img alt="Cận cảnh nạn nhân phóng xạ trên giường bệnh"
+                            class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAiyOQw_2KENXrVE6ojoHuniFlRw9k-QQpyfhOugCetDvbgbwhCX_RE6RECDd1GQrUaoPPaTPn5pymWHFBU-Fb5PuNYJ3eDwL_-DkSGdKnntDqcFFEMKYhZm-HOggLfqYvimau2fWDHS1C5_YBcd_8SElTFBTTRAtQJqiUYJLudS8bsBO1wsXWZzx3dL6eRfU7WkMjMqCCRJ1cSb2TxTfXDWR_8-EqRFReh2n0mfEGc459KgWAU0A2JQdQceHfRKZ5odKf0Uj2_RGo" />
+                    </div>
+                    <div class="flex-1 flex flex-col justify-center py-6 px-6 md:px-0">
+                        <div class="flex items-center mb-3">
+                            <span class="w-2 h-2 bg-primary rounded-full mr-2"></span>
+                            <span class="text-xs font-bold text-gray-400 uppercase tracking-widest">Đạo Đức</span>
+                        </div>
+                        <h3
+                            class="font-display text-2xl font-bold text-white mb-3 group-hover:text-primary transition-colors">
+                            Cái Giá Của Công Dân Sinh Học</h3>
+                        <p class="text-gray-500 mb-6 line-clamp-2 font-light leading-relaxed">
+                            Xem xét cách bức xạ tái cấu trúc mối quan hệ giữa công dân và nhà nước, tạo ra một tầng lớp
+                            sinh học mới được định nghĩa bởi mức độ phơi nhiễm thay vì địa vị xã hội.
+                        </p>
+                        <div class="flex items-center text-xs text-gray-600 space-x-6 uppercase tracking-wider">
+                            <span class="flex items-center"><span
+                                    class="material-symbols-outlined text-sm mr-2">schedule</span> 12 phút đọc</span>
+                            <span class="flex items-center"><span
+                                    class="material-symbols-outlined text-sm mr-2">person</span> TS. A. Petrovna</span>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="flex flex-col md:flex-row gap-8 bg-background-card p-0 md:pr-6 rounded border border-gray-800 hover:border-primary/40 transition-all duration-300 group overflow-hidden">
+                    <div class="w-full md:w-1/3 h-56 md:h-auto overflow-hidden">
+                        <img alt="Bảng điều khiển gỉ sét bên trong nhà máy Chernobyl"
+                            class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuB03wr52RDVX_ZqI7x_jgWcPL54YZL7MULQG6gjICUw3Yqhyf9MDCTDc_H1c9hpRZNbCGaRFVqxozH4AQdl19LpRIFlp--k0-cEZXjyhfw0u29_D_vbrAFX_F3m1b-Uf8dHroC-nyE2mD2G-cCCwCOXn5Mx9ekj01Es3TuoUTp9tIEd32X4ben00fYbqcoxGw3O1a-mAnYrFzotxNBGlzWUIYvPE5Q9RV0UxKjevXS5EC9NTta0MnTk10CwSZUzFlFsqxgCxvRBGhY" />
+                    </div>
+                    <div class="flex-1 flex flex-col justify-center py-6 px-6 md:px-0">
+                        <div class="flex items-center mb-3">
+                            <span class="w-2 h-2 bg-blue-900 rounded-full mr-2"></span>
+                            <span class="text-xs font-bold text-gray-400 uppercase tracking-widest">Công Nghệ</span>
+                        </div>
+                        <h3
+                            class="font-display text-2xl font-bold text-white mb-3 group-hover:text-primary transition-colors">
+                            Lò Phản Ứng RBMK Như Một Phép Ẩn Dụ</h3>
+                        <p class="text-gray-500 mb-6 line-clamp-2 font-light leading-relaxed">
+                            Tại sao các lỗi thiết kế của lò phản ứng RBMK phản chiếu hoàn hảo những khiếm khuyết cấu
+                            trúc của bộ máy chính trị Xô Viết: mạnh mẽ, bất ổn và thiếu sự kìm hãm.
+                        </p>
+                        <div class="flex items-center text-xs text-gray-600 space-x-6 uppercase tracking-wider">
+                            <span class="flex items-center"><span
+                                    class="material-symbols-outlined text-sm mr-2">schedule</span> 8 phút đọc</span>
+                            <span class="flex items-center"><span
+                                    class="material-symbols-outlined text-sm mr-2">person</span> M. Volkov</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="bg-black text-gray-400 border-t border-primary/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+                <div class="col-span-1 lg:col-span-2 pr-8">
+                    <h3 class="font-display text-2xl font-bold text-white mb-6">Triết Học Chernobyl</h3>
+                    <p class="text-gray-500 max-w-sm mb-8 font-light leading-relaxed">
+                        Một đài tưởng niệm kỹ thuật số và kho lưu trữ giáo dục dành riêng cho việc tìm hiểu tác động sâu
+                        sắc về con người và lịch sử của ngày 26 tháng 4 năm 1986.
+                    </p>
+                    <form class="flex flex-col sm:flex-row gap-3">
+                        <input
+                            class="bg-gray-900 text-white border border-gray-800 rounded px-4 py-3 w-full sm:w-auto focus:ring-1 focus:ring-primary focus:border-primary outline-none placeholder-gray-600 text-sm"
+                            placeholder="Email nhận thông tin" type="email" />
+                        <button
+                            class="bg-primary hover:bg-red-900 text-white px-6 py-3 rounded font-medium transition-colors text-sm uppercase tracking-wide border border-transparent"
+                            type="submit">Đăng Ký</button>
+                    </form>
+                </div>
+                <div>
+                    <h4 class="text-xs font-bold text-gray-200 uppercase tracking-widest mb-6">Chủ Đề Cốt Lõi</h4>
+                    <ul class="space-y-4 text-sm">
+                        <li><a class="hover:text-primary transition-colors flex items-center" href="#"><span
+                                    class="w-1 h-1 bg-gray-600 rounded-full mr-2"></span> Quá Trình Thanh Trừng</a></li>
+                        <li><a class="hover:text-primary transition-colors flex items-center" href="#"><span
+                                    class="w-1 h-1 bg-gray-600 rounded-full mr-2"></span> Vùng Cách Ly</a></li>
+                        <li><a class="hover:text-primary transition-colors flex items-center" href="#"><span
+                                    class="w-1 h-1 bg-gray-600 rounded-full mr-2"></span> Hậu Quả Chính Trị</a></li>
+                        <li><a class="hover:text-primary transition-colors flex items-center" href="#"><span
+                                    class="w-1 h-1 bg-gray-600 rounded-full mr-2"></span> Tác Động Sức Khỏe</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-xs font-bold text-gray-200 uppercase tracking-widest mb-6">Về Chúng Tôi</h4>
+                    <ul class="space-y-4 text-sm">
+                        <li><a class="hover:text-primary transition-colors" href="#">Sứ Mệnh</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Đóng Góp</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Tài Liệu Tham Khảo</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Liên Hệ</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div
+                class="border-t border-gray-900 mt-16 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-gray-600">
+                <p>© 2023 Dự Án Giá Trị Của Những Lời Dối Trá. Chỉ sử dụng cho mục đích giáo dục.</p>
+                <div class="flex space-x-8 mt-4 md:mt-0">
+                    <a class="hover:text-white transition-colors" href="#">Chính Sách Bảo Mật</a>
+                    <a class="hover:text-white transition-colors" href="#">Điều Khoản Sử Dụng</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <a id="floating-next-btn" href="index2.html"
+        class="fixed top-1/2 right-8 -translate-y-1/2 bg-primary hover:bg-red-700 text-white p-4 rounded-full shadow-lg transition-all duration-300 z-50 flex items-center justify-center group">
+        <span class="material-icons">arrow_forward</span>
+    </a>
+</body>
+
+</html>
+

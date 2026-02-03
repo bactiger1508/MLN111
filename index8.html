@@ -1,0 +1,423 @@
+﻿<!DOCTYPE html>
+<html class="dark" lang="vi">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Vết Nứt Dân Tộc &amp; Bản Sắc - Liên Bang Tan Vỡ</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&amp;family=Inter:wght@300;400;500;600&amp;family=Merriweather:ital,wght@0,300;0,400;1,400&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#8a2424", // Đỏ Xô Viết
+                        secondary: "#F4D03F",
+                        toxic: "#00F0FF", // Xanh huỳnh quang cho vết nứt
+                        "background-light": "#F9F7F2",
+                        "background-dark": "#050505", // Đen cực độ
+                        "surface-light": "#FFFFFF",
+                        "surface-dark": "#0F0F0F", // Xám rất tối
+                        "surface-accent": "#1A1A1A",
+                    },
+                    fontFamily: {
+                        display: ["Cinzel", "serif"],
+                        sans: ["Inter", "sans-serif"],
+                        serif: ["Merriweather", "serif"],
+                    },
+                    boxShadow: {
+                        'glow': '0 0 10px rgba(0, 240, 255, 0.5), 0 0 20px rgba(0, 240, 255, 0.3)',
+                    }
+                },
+            },
+        };
+    </script>
+    <style>
+        .crack-glow {
+            filter: drop-shadow(0 0 5px #00F0FF) drop-shadow(0 0 10px #00F0FF);
+        }
+
+        .text-glow {
+            text-shadow: 0 0 10px rgba(0, 240, 255, 0.5);
+        }
+    </style>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark text-gray-900 dark:text-gray-100 font-sans antialiased transition-colors duration-300">
+        
+    <header
+        class="relative bg-surface-light dark:bg-surface-dark overflow-hidden border-b border-gray-200 dark:border-gray-800">
+        <div class="absolute inset-0">
+            <div
+                class="absolute inset-0 bg-gradient-to-r from-background-light via-transparent to-background-light dark:from-background-dark dark:via-transparent dark:to-background-dark z-10">
+            </div>
+            <img alt="Kết cấu hạt trừu tượng giống tường bê tông lò phản ứng"
+                class="w-full h-full object-cover opacity-10 dark:opacity-30 mix-blend-overlay grayscale contrast-125"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKKfX1f-W2ipCoy2z7PCBMXguCCyw1n61c_0yE-oUJINMVi2JHXu6CfIKJwccSpv2RdyIUYgXZve6AjGZeq48JvYTU_BrS2DDAfNpZQTYGUfCEmvftS9-9JT4o94-JZudmIPtd4UdI8lSo_Whbbdg2Zh65ItEZVlXVQ32AV4KstdBuF3_3aa41n0y8YQLzJLbzmKFYHmUd4IzhpP5v7VHeWEqg0pxvkOztk-lQQK2XFUwLJNR3jxwE3Kq5J6bq3Q8Il7iB_vPt8iM" />
+        </div>
+        <div class="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 lg:py-32">
+            <div class="max-w-3xl">
+                <p class="text-primary font-bold tracking-[0.2em] uppercase text-sm mb-4">Mô-đun 3: Lý thuyết Rủi ro Xã
+                    hội</p>
+                <h1
+                    class="font-display text-5xl md:text-6xl font-bold text-gray-900 dark:text-white mb-6 leading-tight">
+                    Vết Nứt Dân Tộc
+                </h1>
+                <p class="font-serif text-xl text-gray-600 dark:text-gray-300 leading-relaxed">
+                    Chernobyl không chỉ là một thảm họa hạt nhân; nó là chất xúc tác làm rạn nứt khối đại đoàn kết Xô
+                    Viết. Nó phơi bày toan tính lạnh lùng của Moscow: nơi quyền lực được tập trung, nhưng rủi ro lại
+                    được phân phối về phía ngoại vi.
+                </p>
+                <div class="mt-8 flex gap-4">
+                    <button
+                        class="flex items-center gap-2 text-gray-900 dark:text-white border border-gray-300 dark:border-gray-600 hover:border-toxic hover:text-toxic dark:hover:border-toxic dark:hover:text-toxic px-6 py-3 rounded transition-all group">
+                        <span class="material-icons text-sm group-hover:text-toxic">play_circle_outline</span>
+                        Xem Phân Tích
+                    </button>
+                    <button
+                        class="flex items-center gap-2 text-primary hover:text-red-600 font-medium px-6 py-3 transition-colors">
+                        Đọc Bản Ghi
+                        <span class="material-icons text-sm">arrow_forward</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 mb-24">
+            <div class="lg:col-span-5 space-y-8">
+                <div>
+                    <h2
+                        class="font-display text-2xl font-bold mb-4 text-gray-900 dark:text-white flex items-center gap-3">
+                        <span class="w-8 h-[2px] bg-primary"></span>
+                        Trung tâm &amp; Ngoại vi
+                    </h2>
+                    <div class="prose dark:prose-invert font-serif text-gray-600 dark:text-gray-400">
+                        <p>
+                            Thảm họa đã hé lộ một địa lý quyền lực tàn khốc. Các quyết định được đưa ra tại Điện
+                            Kremlin, cách xa hàng trăm dặm, trong khi bụi phóng xạ chết người lại lắng xuống không đồng
+                            đều trên những cánh đồng của Ukraina và những khu rừng của Belarus.
+                        </p>
+                        <p>
+                            Sự bất cân xứng này đã thổi bùng lên ý thức dân tộc. "Khế ước xã hội" của Liên Xô—sự bảo vệ
+                            đổi lấy lòng trung thành—đã bị phá vỡ không thể cứu vãn.
+                        </p>
+                    </div>
+                </div>
+                <div
+                    class="bg-surface-light dark:bg-surface-accent border border-gray-200 dark:border-gray-800 p-6 rounded-lg shadow-sm">
+                    <h3
+                        class="font-sans font-bold text-sm uppercase tracking-wide text-gray-500 dark:text-gray-400 mb-4">
+                        Chỉ số Rủi ro Xã hội (1986)</h3>
+                    <div class="space-y-6">
+                        <div>
+                            <div class="flex justify-between text-sm mb-2">
+                                <span class="text-gray-700 dark:text-gray-300">Quyền Quyết Định (Moscow)</span>
+                                <span class="font-mono text-primary">95%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 dark:bg-gray-800 rounded-full h-2">
+                                <div class="bg-primary h-2 rounded-full shadow-[0_0_10px_rgba(217,83,79,0.6)]"
+                                    style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-sm mb-2">
+                                <span class="text-gray-700 dark:text-gray-300">Phơi nhiễm Phóng xạ (Belarus)</span>
+                                <span class="font-mono text-toxic text-glow">70%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 dark:bg-gray-800 rounded-full h-2">
+                                <div class="bg-toxic h-2 rounded-full opacity-90 shadow-[0_0_10px_rgba(0,240,255,0.6)]"
+                                    style="width: 70%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-sm mb-2">
+                                <span class="text-gray-700 dark:text-gray-300">Phơi nhiễm Phóng xạ (Ukraina)</span>
+                                <span class="font-mono text-toxic text-glow">20%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 dark:bg-gray-800 rounded-full h-2">
+                                <div class="bg-toxic h-2 rounded-full opacity-70 shadow-[0_0_10px_rgba(0,240,255,0.4)]"
+                                    style="width: 20%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="lg:col-span-7">
+                <div
+                    class="relative bg-gray-100 dark:bg-black rounded-lg overflow-hidden border border-gray-200 dark:border-gray-800 h-full min-h-[500px] shadow-2xl">
+                    <img alt="Bản đồ cách điệu biên giới Liên Xô với lớp phủ nhiệt"
+                        class="absolute inset-0 w-full h-full object-cover opacity-30 grayscale contrast-150 mix-blend-luminosity"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7q2aO5K92gCu_YH-WR-D2YLPBtWPSScxexo-QxSoDWeSt0QvCSZOhsQ0yCSvDec7pNCbDGOo67X9duPid4TRE0rbNKu2Xq3846pZp4l9bUIvNnKj8iECAmRpuao3dAdPSgMNfDCdRBkIu8EHJppGEeeQsK-1ISH-tPqPglB5f95WXWjCp9aFvEf33_FOPVeVlM5iTYlQ39LFxDGKDUB46nPN9GYCr-4akbyXZ8viBFTlX0HCAh8kL4lMDxTt67iHPv0cnkZtTfoc" />
+                    <div
+                        class="absolute inset-0 bg-radial-gradient from-transparent to-black opacity-80 pointer-events-none">
+                    </div>
+                    <svg class="absolute inset-0 w-full h-full pointer-events-none z-10"
+                        preserveAspectRatio="xMidYMid slice" viewBox="0 0 800 600">
+                        <defs>
+                            <filter height="140%" id="glow-blue" width="140%" x="-20%" y="-20%">
+                                <feGaussianBlur result="blur" stdDeviation="2"></feGaussianBlur>
+                                <feComposite in="SourceGraphic" in2="blur" operator="over"></feComposite>
+                            </filter>
+                        </defs>
+                        <g class="crack-glow" fill="none" stroke="#00F0FF" stroke-linecap="round"
+                            stroke-linejoin="round" stroke-width="2">
+                            <path d="M 280,300 L 290,280 L 285,260 L 300,240 L 295,220 L 310,200 L 305,180"
+                                opacity="0.8">
+                                <animate attributeName="opacity" dur="4s" repeatCount="indefinite" values="0.4;0.9;0.4">
+                                </animate>
+                            </path>
+                            <path d="M 280,300 L 260,295 L 240,310 L 220,305 L 200,320" opacity="0.6">
+                                <animate attributeName="opacity" dur="3s" repeatCount="indefinite" values="0.3;0.8;0.3">
+                                </animate>
+                            </path>
+                            <path d="M 280,300 L 320,310 L 340,300 L 380,320 L 420,310" opacity="0.5"
+                                stroke-dasharray="4 2">
+                            </path>
+                        </g>
+                        <circle cx="280" cy="300" fill="url(#blue-glow-gradient)" opacity="0.2" r="60">
+                            <animate attributeName="r" dur="4s" repeatCount="indefinite" values="50;70;50"></animate>
+                        </circle>
+                        <radialGradient id="blue-glow-gradient">
+                            <stop offset="0%" stop-color="#00F0FF"></stop>
+                            <stop offset="100%" stop-color="transparent"></stop>
+                        </radialGradient>
+                    </svg>
+                    <div class="absolute inset-0 p-8 flex flex-col justify-center items-center z-20">
+                        <div class="absolute top-1/4 right-1/4 flex flex-col items-center group cursor-pointer"
+                            style="top: 25%; right: 25%;">
+                            <div
+                                class="w-4 h-4 bg-gray-900 dark:bg-white rounded-full border-4 border-primary shadow-[0_0_20px_rgba(217,83,79,0.8)] z-10 group-hover:scale-125 transition-transform">
+                            </div>
+                            <span
+                                class="mt-2 text-xs font-bold bg-white dark:bg-black border border-primary px-2 py-1 rounded text-gray-900 dark:text-white uppercase tracking-wider">Moscow
+                                (Quyền lực)</span>
+                            <svg class="absolute top-2 right-2 w-64 h-64 pointer-events-none overflow-visible">
+                                <line class="stroke-primary stroke-1 stroke-dashed opacity-30" x1="0" x2="-140" y1="0"
+                                    y2="100"></line>
+                            </svg>
+                        </div>
+                        <div class="absolute top-1/2 left-1/3 flex flex-col items-center group cursor-pointer"
+                            style="top: 48%; left: 32%;">
+                            <div class="relative">
+                                <div class="absolute inset-0 bg-toxic blur-lg opacity-50 animate-pulse"></div>
+                                <div
+                                    class="w-12 h-12 rounded-full border border-toxic/50 bg-black/60 flex items-center justify-center relative z-10">
+                                    <span class="material-icons text-toxic text-lg">warning</span>
+                                </div>
+                            </div>
+                            <span
+                                class="mt-2 text-xs font-bold bg-black border border-toxic/50 text-toxic px-2 py-1 rounded shadow-lg uppercase tracking-wider">Chernobyl
+                                (Tâm chấn)</span>
+                        </div>
+                        <div class="absolute top-1/3 left-1/4 flex flex-col items-center group cursor-pointer"
+                            style="top: 35%; left: 25%;">
+                            <div class="w-3 h-3 bg-gray-400 dark:bg-gray-500 rounded-full z-10 ring-2 ring-toxic/30">
+                            </div>
+                            <span class="mt-2 text-xs text-gray-400 dark:text-gray-400 font-medium">Minsk</span>
+                        </div>
+                    </div>
+                    <div
+                        class="absolute bottom-4 left-4 bg-black/90 backdrop-blur p-4 rounded border border-gray-800 z-30 shadow-xl">
+                        <div class="flex items-center gap-2 mb-2">
+                            <div class="w-2 h-2 rounded-full bg-white border border-primary shadow-[0_0_5px_red]"></div>
+                            <span class="text-xs text-gray-300">Trung tâm Chính trị</span>
+                        </div>
+                        <div class="flex items-center gap-2 mb-2">
+                            <div class="w-2 h-2 rounded-full bg-toxic/20 border border-toxic shadow-[0_0_5px_cyan]">
+                            </div>
+                            <span class="text-xs text-gray-300">Vùng Phơi nhiễm</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <div class="w-4 h-0.5 bg-toxic shadow-[0_0_5px_cyan]"></div>
+                            <span class="text-xs text-gray-300">Vết nứt Xã hội</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="mb-24">
+            <div class="flex justify-between items-end mb-10 border-b border-gray-200 dark:border-gray-800 pb-4">
+                <div>
+                    <h2 class="font-display text-3xl font-bold text-gray-900 dark:text-white">Tiếng nói từ các Cộng hòa
+                    </h2>
+                    <p class="text-gray-500 dark:text-gray-400 mt-2 font-serif italic">Những lời chứng từ một đế chế rạn
+                        vỡ.</p>
+                </div>
+                <div class="flex gap-2">
+                    <button
+                        class="w-10 h-10 flex items-center justify-center rounded-full border border-gray-300 dark:border-gray-700 text-gray-600 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-surface-accent transition-colors">
+                        <span class="material-icons">chevron_left</span>
+                    </button>
+                    <button
+                        class="w-10 h-10 flex items-center justify-center rounded-full border border-gray-300 dark:border-gray-700 text-gray-600 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-surface-accent transition-colors">
+                        <span class="material-icons">chevron_right</span>
+                    </button>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div
+                    class="group bg-surface-light dark:bg-surface-accent border border-gray-200 dark:border-gray-800 p-8 rounded-lg hover:shadow-glow transition-all duration-500 hover:border-toxic/30 relative overflow-hidden">
+                    <div
+                        class="absolute top-0 left-0 w-1 h-full bg-toxic/50 group-hover:bg-toxic transition-colors shadow-[0_0_10px_cyan]">
+                    </div>
+                    <span
+                        class="material-icons text-4xl text-gray-300 dark:text-gray-700 mb-4 group-hover:text-toxic transition-colors">format_quote</span>
+                    <p class="font-serif text-gray-700 dark:text-gray-300 mb-6 leading-relaxed">
+                        "Họ nói với chúng tôi mọi thứ đã được kiểm soát. Họ bảo chúng tôi uống vodka và rửa tay. Trong
+                        khi đó, con cái chúng tôi đang hít thở lửa. Moscow thì im lặng."
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <div
+                            class="w-10 h-10 bg-gray-200 dark:bg-gray-800 rounded-full flex items-center justify-center overflow-hidden border border-gray-700">
+                            <span class="font-display font-bold text-gray-500">VP</span>
+                        </div>
+                        <div>
+                            <p class="font-bold text-sm text-gray-900 dark:text-white">Valery P.</p>
+                            <p class="text-xs text-gray-500 uppercase tracking-wide text-toxic/70">Pripyat, Ukraina SSR
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="group bg-surface-light dark:bg-surface-accent border border-gray-200 dark:border-gray-800 p-8 rounded-lg hover:shadow-glow transition-all duration-500 hover:border-toxic/30 relative overflow-hidden">
+                    <div
+                        class="absolute top-0 left-0 w-1 h-full bg-toxic/50 group-hover:bg-toxic transition-colors shadow-[0_0_10px_cyan]">
+                    </div>
+                    <span
+                        class="material-icons text-4xl text-gray-300 dark:text-gray-700 mb-4 group-hover:text-toxic transition-colors">format_quote</span>
+                    <p class="font-serif text-gray-700 dark:text-gray-300 mb-6 leading-relaxed">
+                        "Gió thổi về phương Bắc. Chúng tôi nhận 70% lượng bụi phóng xạ. Chúng tôi là bộ lọc im lặng cho
+                        châu Âu, bị hiến tế mà không một lời hỏi han."
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <div
+                            class="w-10 h-10 bg-gray-200 dark:bg-gray-800 rounded-full flex items-center justify-center overflow-hidden border border-gray-700">
+                            <span class="font-display font-bold text-gray-500">SA</span>
+                        </div>
+                        <div>
+                            <p class="font-bold text-sm text-gray-900 dark:text-white">Svetlana A.</p>
+                            <p class="text-xs text-gray-500 uppercase tracking-wide text-toxic/70">Gomel, Byelorussia
+                                SSR</p>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="group bg-surface-light dark:bg-surface-accent border border-gray-200 dark:border-gray-800 p-8 rounded-lg hover:shadow-lg transition-all hover:border-primary/50 dark:hover:border-primary/50 relative overflow-hidden">
+                    <div
+                        class="absolute top-0 left-0 w-1 h-full bg-primary/50 group-hover:bg-primary transition-colors">
+                    </div>
+                    <span
+                        class="material-icons text-4xl text-gray-300 dark:text-gray-700 mb-4 group-hover:text-primary transition-colors">format_quote</span>
+                    <p class="font-serif text-gray-700 dark:text-gray-300 mb-6 leading-relaxed">
+                        "Sự hoảng loạn còn tệ hơn phóng xạ. Nhà nước phải tỏ ra mạnh mẽ. Nếu chúng ta thừa nhận yếu kém
+                        bây giờ, người Mỹ sẽ thắng. Người dân phải chờ đợi."
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <div
+                            class="w-10 h-10 bg-gray-200 dark:bg-gray-800 rounded-full flex items-center justify-center overflow-hidden border border-gray-700">
+                            <span class="font-display font-bold text-gray-500">IM</span>
+                        </div>
+                        <div>
+                            <p class="font-bold text-sm text-gray-900 dark:text-white">Igor M.</p>
+                            <p class="text-xs text-primary/70 uppercase tracking-wide">Moscow, Nga SFSR</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="relative h-64 md:h-80 rounded-lg overflow-hidden mb-24 group border border-gray-800">
+            <img alt="Đu quay ở Pripyat, bị bỏ hoang"
+                class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 grayscale hover:grayscale-0 opacity-60"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDG8uplHweSOKj5Mh6gMk_Dthnv5v2X8hGdrOskUNKI_FeXcyYxHUp8KK-Jou5nLOu07v-zdYBIVveSwzVcNKpeHURDBj3iO9fjlAK8mV85SO_qAt1qrrNoqkhfZzll8J5Ijy6zd8MvP8NdeFvlw5VRa8GnKz7ooTkfBcY1zLyKAk4-Xk-T3-zq0C2mDtG3T0TOGMyrJKC1pBaC6aW7u-oZmrGis9HXe9jgolAjxkPdoBBwBs_DAGJUvSUBFDBKl5uH1EyyrUtvo5g" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent flex items-end p-8">
+                <div class="max-w-2xl">
+                    <p
+                        class="text-toxic text-sm font-bold uppercase tracking-wider mb-2 drop-shadow-[0_0_5px_rgba(0,240,255,0.8)]">
+                        Tư liệu Lưu trữ</p>
+                    <h3 class="text-white font-display text-2xl font-bold">Thành phố Ngừng Thời gian</h3>
+                    <p class="text-gray-300 mt-2 font-serif text-sm">Pripyat, từng là thành phố kiểu mẫu của Liên Xô,
+                        giờ đây đứng như một đài tưởng niệm ma quái cho sự thất bại của công nghệ và sự ngạo mạn chính
+                        trị.</p>
+                </div>
+            </div>
+        </div>
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-12 border-t border-gray-200 dark:border-gray-800 pt-16">
+            <div>
+                <h4 class="font-display font-bold text-lg text-gray-900 dark:text-white mb-4">Bối cảnh Lịch sử</h4>
+                <ul class="space-y-4">
+                    <li class="flex items-start gap-3">
+                        <span class="material-icons text-primary text-sm mt-1">article</span>
+                        <div>
+                            <a class="text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-primary font-medium transition-colors"
+                                href="#">Chính sách "Glasnost" của Gorbachev</a>
+                            <p class="text-sm text-gray-500 mt-1">Sự minh bạch vô tình đã đẩy nhanh sự sụp đổ như thế
+                                nào.</p>
+                        </div>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="material-icons text-primary text-sm mt-1">article</span>
+                        <div>
+                            <a class="text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-primary font-medium transition-colors"
+                                href="#">Cuộc diễu hành 1/5 tại Kyiv</a>
+                            <p class="text-sm text-gray-500 mt-1">Dòng thời gian của quyết định chết người khi vẫn tiến
+                                hành lễ hội.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            <div class="bg-gray-100 dark:bg-surface-accent p-8 rounded-lg border border-gray-800">
+                <h4 class="font-display font-bold text-lg text-gray-900 dark:text-white mb-2">Chương Tiếp Theo</h4>
+                <p class="text-gray-600 dark:text-gray-400 mb-6 text-sm">Tiếp tục đến phần phân tích nỗ lực ngăn chặn và
+                    những người dọn dẹp (liquidators) đã hy sinh tương lai của họ.</p>
+                <div class="flex items-center justify-between">
+                    <span class="text-xs font-mono text-gray-500">BIẾN THỂ 08/10</span>
+                    <a class="inline-flex items-center justify-center px-5 py-2 border border-transparent text-sm font-medium rounded-md text-white bg-primary hover:bg-red-700 transition-colors shadow-lg shadow-red-900/20"
+                        href="#">
+                        Tiếp tục: 'Những Người Dọn Dẹp'
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="bg-surface-light dark:bg-surface-dark border-t border-gray-200 dark:border-gray-800 py-12">
+        <div
+            class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center gap-2">
+                <span class="material-icons text-gray-400">school</span>
+                <span class="font-display font-bold text-gray-900 dark:text-gray-100">CHERNOBYL: DI SẢN</span>
+            </div>
+            <div class="text-sm text-gray-500 dark:text-gray-400 text-center md:text-right">
+                <p>© 2023 Kho Lưu trữ Lịch sử Giáo dục. Mọi quyền được bảo lưu.</p>
+                <p class="mt-1">Thiết kế cho mục đích học thuật. Nguồn trích dẫn từ Lưu trữ Nhà nước.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a id="floating-next-btn" href="index9.html" class="fixed top-1/2 right-8 -translate-y-1/2 bg-primary hover:bg-red-700 text-white p-4 rounded-full shadow-lg transition-all duration-300 z-50 flex items-center justify-center group">
+        <span class="material-icons">arrow_forward</span>
+    </a>
+    <a id="floating-prev-btn" href="index7.html" class="fixed top-1/2 left-8 -translate-y-1/2 bg-gray-800 hover:bg-gray-700 text-white p-4 rounded-full shadow-lg transition-all duration-300 z-50 flex items-center justify-center group border border-gray-600">
+        <span class="material-icons">arrow_back</span>
+    </a>
+</body>
+
+</html>
+
+
+
+
+
+
+

@@ -1,0 +1,258 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Điểm Gãy Của Một Kỷ Nguyên - Di Sản Chernobyl</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&amp;family=Roboto+Mono:wght@300;400;500&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#8a2424", // Cold Blue Grey - Ash-like
+                        "background-light": "#ECEFF1", // Cold light grey
+                        "background-dark": "#0F172A", // Deep cold slate
+                        "surface-light": "#FFFFFF",
+                        "surface-dark": "#1E293B", // Slate 800
+                        "accent-dark": "#334155",
+                        "text-main-light": "#263238", // Blue Grey 900
+                        "text-main-dark": "#ECEFF1", // Blue Grey 50
+                        "text-muted-light": "#546E7A", // Blue Grey 600
+                        "text-muted-dark": "#94A3B8", // Slate 400
+                    },
+                    fontFamily: {
+                        display: ["'Playfair Display'", "serif"],
+                        body: ["'Roboto Mono'", "monospace"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "2px",
+                        'lg': "4px",
+                    },
+                    backgroundImage: {
+                        'noise': "url('data:image/svg+xml,%3Csvg viewBox=%220 0 200 200%22 xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cfilter id=%22noiseFilter%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%220.65%22 numOctaves=%223%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23noiseFilter)%22 opacity=%220.05%22/%3E%3C/svg%3E')",
+                    }
+                },
+            },
+        };
+    </script>
+    <style>
+        .bg-noise {
+            position: relative
+        }
+
+        .bg-noise::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuBtPY9Q7nUiV-UcG6xcy5tykzmqd_2Jl3FIW3H9PJbGAh_ftgAUj0JZGXonJlKY8fGU9NNYKIjFB7bh_R-uUT_W7ALiqV6ZJuZ6VD7S_RX1J4-Uu01jsmu6m6952tce0MOI3iJphA89YUl_pT1ZG6GNFjcB6psvTLloW31OeTEc8VcK0MirU6r2Sv_sBPp5cNPqv_3xsh3yZ-W5YdacK9zwiu8uNXTCcnOVuh4CP-Mk5vR71XnzqUMNb4HSFZBvg3sGWCzcqgPWjk8);
+            pointer-events: none;
+            z-index: 1
+        }
+
+        .content-z {
+            position: relative;
+            z-index: 10
+        }
+
+        .cold-filter {
+            filter: grayscale(100%) sepia(20%) hue-rotate(180deg) saturate(80%);
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet" />
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark text-text-main-light dark:text-text-main-dark transition-colors duration-300 min-h-screen flex flex-col font-body bg-noise">
+        
+    <main class="flex-grow content-z">
+        <section
+            class="relative min-h-[90vh] flex flex-col items-center justify-center overflow-hidden border-b border-gray-300 dark:border-accent-dark py-12">
+            <div class="absolute inset-0 z-0 opacity-10 dark:opacity-20 pointer-events-none">
+                <div
+                    class="absolute top-0 right-0 w-full h-full bg-gradient-to-b from-gray-300 via-transparent to-gray-900 dark:from-gray-800">
+                </div>
+            </div>
+            <div class="max-w-4xl mx-auto px-6 relative z-10 w-full text-center space-y-12">
+                <div
+                    class="inline-block px-3 py-1 text-xs font-bold tracking-[0.2em] uppercase text-primary border border-primary/30 mb-4">
+                    Điểm Gãy Của Gorbachev
+                </div>
+                <div
+                    class="relative w-full max-w-lg mx-auto aspect-square overflow-hidden grayscale contrast-125 border border-gray-400 dark:border-gray-700 shadow-2xl rounded-full">
+                    <img alt="Đồng hồ cát bị vỡ, cát chảy ra không phải là cát mà là tro bụi phóng xạ"
+                        class="object-cover w-full h-full mix-blend-multiply dark:mix-blend-normal opacity-90 hover:scale-105 transition-transform duration-[2000ms] cold-filter"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrmmkhXIvNsqdmXC6o6wXUM-zZ19wn_8Gc3IcjMS_P9ClWUPbi7SYZzg6Zcqnwcte8hlnD6ztwBhyccLOZ5Jq-La1CGFew-DSxujyQSlXFrmSdW4qpRs4HrvzXCrVS1yI2wDGJDXyv61fQZJ_Qvy6VbXnqnyqEgaT9U7X2Ye1gVgjT0IZkMoOVCk070mGskY76lk6Z0R6mTzzGxSLUZDCUh5gSl8YUTACMu12fhAzFNdUO5bVDtFsIT-KH2zqZUjdgSzMN25anUXI" />
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-background-light via-transparent to-transparent dark:from-background-dark opacity-60">
+                    </div>
+                </div>
+                <div class="space-y-6 -mt-12 relative z-20">
+                    <h1
+                        class="font-display font-black text-6xl md:text-8xl leading-tight text-text-main-light dark:text-text-main-dark drop-shadow-lg">
+                        "Đời tôi <br /><span
+                            class="text-primary italic font-serif text-5xl md:text-7xl font-normal">chia làm hai</span>"
+                    </h1>
+                    <p
+                        class="text-lg md:text-xl font-light italic text-text-muted-light dark:text-gray-400 max-w-2xl mx-auto">
+                        Một phần trước Chernobyl, và một phần sau đó. Khi thời gian của một chế độ chảy trôi thành tro
+                        bụi.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <section class="max-w-5xl mx-auto px-6 py-20">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-12">
+                <div
+                    class="md:col-span-3 space-y-8 border-t border-gray-300 dark:border-accent-dark pt-6 md:pt-0 md:border-t-0 md:border-r md:pr-6 h-fit sticky top-24">
+                    <div>
+                        <h3
+                            class="text-xs uppercase tracking-widest font-bold text-text-muted-light dark:text-text-muted-dark mb-2">
+                            Chủ Đề</h3>
+                        <p class="text-sm font-medium">Sự Kết Thúc Của Perestroika</p>
+                    </div>
+                    <div>
+                        <h3
+                            class="text-xs uppercase tracking-widest font-bold text-text-muted-light dark:text-text-muted-dark mb-2">
+                            Ngày Tháng</h3>
+                        <p class="text-sm font-medium">26 Tháng 4, 1986</p>
+                    </div>
+                    <div>
+                        <h3
+                            class="text-xs uppercase tracking-widest font-bold text-text-muted-light dark:text-text-muted-dark mb-2">
+                            Tác Động</h3>
+                        <p class="text-sm font-medium">Sụp Đổ Kinh Tế<br />Phá Sản Đạo Đức</p>
+                    </div>
+                    <div class="pt-8">
+                        <div
+                            class="w-full aspect-square bg-gray-200 dark:bg-accent-dark relative overflow-hidden group cursor-pointer cold-filter">
+                            <img alt="Mặt nạ phòng độc bị bỏ lại ở Pripyat"
+                                class="w-full h-full object-cover opacity-80 group-hover:scale-110 transition-transform duration-700 grayscale"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2gtaeFutdhjh8COW7zAnvtfg6_rVDCKc2UkPB0OeiYIZrfRTc-cg5ugkbggQZHxPu9wzMYTuByhd93HxKRj8W5MP3E7-M2ausQckeM0UX723jy3RetcE8Mq9bbMqVP5uLzHEJwJZL82WSpglUOoBZgvl44rdGnsUoNyTt5gLAFKqLOi5_H1RbHNRu1R4xmPS6H1fAfAGKGcH9rpu6mqz-Xr-aXxb9WTDZoGlX7i28YaAsWScI818kuZpOcdlVxjbfeGFZCvUzJgU" />
+                            <div
+                                class="absolute inset-0 flex items-center justify-center bg-black/40 group-hover:bg-black/20 transition-colors">
+                                <span class="material-icons text-white text-3xl">play_circle</span>
+                            </div>
+                        </div>
+                        <p class="text-xs mt-2 text-text-muted-light dark:text-text-muted-dark">Xem: Bài Phát Biểu Cuối
+                            Cùng</p>
+                    </div>
+                </div>
+                <div class="md:col-span-9 prose dark:prose-invert max-w-none text-justify">
+                    <h2 class="font-display text-3xl font-bold mb-6 text-text-main-light dark:text-gray-100">Cái Giá Của
+                        Những Lời Nói Dối</h2>
+                    <p class="text-lg leading-relaxed mb-6 font-serif text-text-muted-light dark:text-gray-300">
+                        Trong nhiều thập kỷ, Liên Xô đã xây dựng hình ảnh về sự không thể sai lầm của khoa học và sức
+                        mạnh công nghiệp. Thảm họa Chernobyl đã lột bỏ lớp vỏ bọc này, phơi bày một cơ sở hạ tầng mục
+                        nát được gắn kết bởi sự bí mật và chối bỏ. Đối với Gorbachev, kiến trúc sư của <em>Glasnost</em>
+                        (sự cởi mở), sự trớ trêu này tàn nhẫn và tuyệt đối.
+                    </p>
+                    <p class="mb-6 text-text-muted-light dark:text-gray-400">
+                        Gánh nặng tài chính thật đáng kinh ngạc. Nỗ lực dọn dẹp, huy động hàng trăm ngàn người thanh
+                        trừng (liquidators), đã tiêu tốn hàng tỷ rúp vào thời điểm nền kinh tế Liên Xô đang chao đảo.
+                        Nguồn lực dành cho hiện đại hóa và cải cách đã bị chuyển sang ngăn chặn và bồi thường. Giấc mơ
+                        về một nhà nước xã hội chủ nghĩa được hồi sinh đã bị chôn vùi dưới lớp bê tông của Cỗ quan tài
+                        (Sarcophagus).
+                    </p>
+                    <div class="my-12 p-8 bg-surface-light dark:bg-surface-dark border-l-2 border-primary shadow-lg">
+                        <h4 class="font-bold text-lg mb-2 uppercase tracking-wide text-primary">Góc Nhìn Chính</h4>
+                        <p class="italic font-display text-xl text-text-main-light dark:text-gray-200">
+                            "Vụ nổ hạt nhân tại Chernobyl... có lẽ là nguyên nhân thực sự dẫn đến sự sụp đổ của Liên Xô
+                            5 năm sau đó." — Mikhail Gorbachev, 2006
+                        </p>
+                    </div>
+                    <h3 class="font-display text-2xl font-bold mb-4 mt-8 text-text-main-light dark:text-gray-100">Sự
+                        Phán Xét Đạo Đức</h3>
+                    <p class="mb-6 text-text-muted-light dark:text-gray-400">
+                        Ngoài sự tàn phá về kinh tế, Chernobyl còn gây ra một vết thương chí mạng cho uy tín đạo đức của
+                        Đảng Cộng sản. Sự chậm trễ ban đầu trong việc sơ tán, sự che giấu các chỉ số phóng xạ và việc để
+                        người dân tiếp xúc với cái chết vô hình đã phá vỡ khế ước xã hội. Làm sao một chính phủ có thể
+                        tuyên bố bảo vệ giai cấp vô sản trong khi cố ý đầu độc họ để giữ thể diện?
+                    </p>
+                    <p class="mb-6 text-text-muted-light dark:text-gray-400">
+                        Lời chiêm nghiệm của Gorbachev rằng đời ông "chia làm hai" nói lên sự vỡ mộng sâu sắc này. Trước
+                        đó, người ta hy vọng rằng hệ thống có thể được sửa chữa từ bên trong. Sau đó, chỉ còn là sự kiểm
+                        soát thiệt hại cho một đế chế đang rơi tự do, khi cát trong chiếc đồng hồ đã cạn và thay vào đó
+                        là tro bụi của sự hủy diệt.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <section class="w-full bg-gray-900 dark:bg-black text-white py-16 content-z border-t border-gray-800">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="flex justify-between items-end mb-8">
+                    <h2 class="font-display text-3xl">Lưu Trữ Hình Ảnh</h2>
+                    <a class="text-sm border-b border-primary pb-1 hover:text-primary transition-colors" href="#">Xem
+                        Toàn Bộ Thư Viện</a>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div class="group relative aspect-video overflow-hidden bg-gray-800 cold-filter">
+                        <img alt="Đu quay bỏ hoang ở Pripyat"
+                            class="object-cover w-full h-full opacity-70 group-hover:opacity-100 transition-opacity duration-500"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2BQO3qfiVW-ya1BcA8LOyyaSJ2HQgqoFkxdcPAbNlgj18fGAUIM1ZIFRWLdBQNQ8wkKZvdGK9E2Gx2Xx_gC9MfVdFbx7YVZSwEICwH4ikTGoyvLhwhp_6r22Zs1UkXbubJ9sUP1vQa1HS6kbSOHm8hNnSuUZKj2axwe75jjKv3aaftPBp-CSx-fuZU0LfzQamf4GQgn_crKfD0hyyaGlZHBp00HRjM_UnBkzUc2YJTLmMJwOletVkfE1FrHejJwLJyJcnqmvaEW4" />
+                        <div class="absolute bottom-0 left-0 p-4 bg-gradient-to-t from-black to-transparent w-full">
+                            <span class="text-xs font-mono uppercase tracking-widest text-primary">Pripyat</span>
+                            <p class="font-medium text-sm">Thành Phố Im Lặng</p>
+                        </div>
+                    </div>
+                    <div class="group relative aspect-video overflow-hidden bg-gray-800 cold-filter">
+                        <img alt="Bảng điều khiển phòng điều khiển mục nát"
+                            class="object-cover w-full h-full opacity-70 group-hover:opacity-100 transition-opacity duration-500"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOhigrpO4zGkyaKUkwSQjxNJbruj9bxD7Cg07II0XVpdV4O7P3BAY0AvUiJRX9a4F_P_Lqq1AOHtERsgo-ETJ7ONrXKoFva_41XB2IPuUUja3x2n_fkq4a47hXRwUJUTLr_RRGdV3RaE-93pkastWPAyBIyBBAv8xRtOpvx6CaLHs8TfLW0iHqSFVoYtmwA5ZnXF7udkU9sgjsDAaMqEPewfoiJ6gKDQAu_7vs7O0quUXafU4iVJSx0GUa3OZjyXLmhbJjidTObtE" />
+                        <div class="absolute bottom-0 left-0 p-4 bg-gradient-to-t from-black to-transparent w-full">
+                            <span class="text-xs font-mono uppercase tracking-widest text-primary">Phòng Điều
+                                Khiển</span>
+                            <p class="font-medium text-sm">Thất Bại Analog</p>
+                        </div>
+                    </div>
+                    <div class="group relative aspect-video overflow-hidden bg-gray-800 cold-filter">
+                        <img alt="Kết cấu kim loại rỉ sét và mục nát"
+                            class="object-cover w-full h-full opacity-70 group-hover:opacity-100 transition-opacity duration-500"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaRbN-xourpOLNCWX4ordq0O_ik9m67DVbxCPzVQsFNM1Hisj3KVEoaSGqguNM21xc1iH4WOb1N5i1XDPWtjSifcjxcdV8P2t6aPJiHIF0wjNTNICtdHk7z1ccbEV8pNjTBin1K62L4y9X4ncmmbAvbbt6FjRjWUhMb-Pkg-8fN1fnBncXKEKSg9bl5eqs0pIlbhb-ergAYKV03HRG3FhRSgww9x9SYH8wT5C5ORsmY5Yp-2eLYSknRzIXsbNtl0ZuPti-LRDI5Ts" />
+                        <div class="absolute bottom-0 left-0 p-4 bg-gradient-to-t from-black to-transparent w-full">
+                            <span class="text-xs font-mono uppercase tracking-widest text-primary">Người Dọn Dẹp</span>
+                            <p class="font-medium text-sm">Cái Giá Của Con Người</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="bg-surface-light dark:bg-background-dark border-t border-gray-300 dark:border-accent-dark content-z">
+        <div class="max-w-7xl mx-auto px-6 py-12 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center space-x-2">
+                <span class="material-icons text-primary">radioactive</span>
+                <span class="font-display font-bold uppercase text-sm">Lưu Trữ Chernobyl</span>
+            </div>
+            <div class="text-xs text-text-muted-light dark:text-text-muted-dark text-center md:text-right font-mono">
+                <p>© 2023 Dự án Góc Nhìn Lịch Sử. Bảo lưu mọi quyền.</p>
+                <p class="mt-1">Chỉ sử dụng cho mục đích giáo dục. Dữ liệu từ các kho lưu trữ mở.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a id="floating-next-btn" href="index8.html" class="fixed top-1/2 right-8 -translate-y-1/2 bg-primary hover:bg-red-700 text-white p-4 rounded-full shadow-lg transition-all duration-300 z-50 flex items-center justify-center group">
+        <span class="material-icons">arrow_forward</span>
+    </a>
+    <a id="floating-prev-btn" href="index6.html" class="fixed top-1/2 left-8 -translate-y-1/2 bg-gray-800 hover:bg-gray-700 text-white p-4 rounded-full shadow-lg transition-all duration-300 z-50 flex items-center justify-center group border border-gray-600">
+        <span class="material-icons">arrow_back</span>
+    </a>
+</body>
+
+</html>
+
+
+
+
+
+
+
