@@ -1,5 +1,5 @@
-﻿<!DOCTYPE html>
-<html lang="vi">
+<!DOCTYPE html>
+<html class="dark" lang="vi">
 
 <head>
     <meta charset="utf-8" />
@@ -10,6 +10,7 @@
         href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&amp;family=Inter:wght@300;400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,700;1,400&amp;display=swap"
         rel="stylesheet" />
     <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+    <link href="css/animations.css" rel="stylesheet" />
     <script>
         tailwind.config = {
             darkMode: "class",
@@ -71,8 +72,9 @@
 
 <body
     class="bg-background-dark text-text-light font-body transition-colors duration-300 antialiased selection:bg-primary selection:text-white overflow-x-hidden">
+    <div class="page-transition-overlay"></div>
 
-    <header class="relative min-h-screen flex items-center justify-center overflow-hidden">
+    <header class="relative min-h-screen flex items-center justify-center overflow-hidden reveal">
         <div class="absolute inset-0 z-0">
             <img alt="Shattered mirror effect background"
                 class="w-full h-full object-cover opacity-30 filter grayscale contrast-125 scale-105"
@@ -104,11 +106,37 @@
             <span class="material-icons text-white text-3xl">expand_more</span>
         </div>
     </header>
-    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 grid grid-cols-1 lg:grid-cols-12 gap-12 relative z-20">
+    <main
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 grid grid-cols-1 lg:grid-cols-12 gap-12 relative z-20 reveal">
         <aside class="lg:col-span-3 lg:sticky lg:top-24 h-fit space-y-8">
             <div class="glass-panel p-6 rounded-none border-l-2 border-primary/20">
                 <h3 class="font-display text-xs font-bold uppercase tracking-[0.2em] mb-6 text-primary">Mục Lục</h3>
-
+                <ul class="space-y-4 text-sm text-gray-400 font-light">
+                    <li>
+                        <a href="#glasnost"
+                            class="block hover:text-white hover:translate-x-1 transition-all duration-300 flex items-center group">
+                            <span
+                                class="w-1 h-1 bg-primary rounded-full mr-3 opacity-0 group-hover:opacity-100 transition-opacity"></span>
+                            Sự Thất Bại Của Glasnost
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#fallout-map"
+                            class="block hover:text-white hover:translate-x-1 transition-all duration-300 flex items-center group">
+                            <span
+                                class="w-1 h-1 bg-primary rounded-full mr-3 opacity-0 group-hover:opacity-100 transition-opacity"></span>
+                            Bản Đồ Phóng Xạ
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#impact"
+                            class="block hover:text-white hover:translate-x-1 transition-all duration-300 flex items-center group">
+                            <span
+                                class="w-1 h-1 bg-primary rounded-full mr-3 opacity-0 group-hover:opacity-100 transition-opacity"></span>
+                            Sự Tàn Phá Kinh Tế
+                        </a>
+                    </li>
+                </ul>
             </div>
             <div
                 class="bg-gradient-to-br from-surface-card to-black p-6 border border-white/5 relative overflow-hidden group">
@@ -127,23 +155,17 @@
             </div>
         </aside>
         <article class="lg:col-span-9 space-y-24">
-            <section class="relative" id="glasnost">
+            <section class="relative reveal" id="glasnost">
                 <div class="flex items-center space-x-6 mb-8">
                     <span class="text-4xl font-display text-white/10 font-bold">01</span>
                     <h2 class="font-display text-3xl font-bold text-white tracking-wide">Sự Thất Bại Của Glasnost</h2>
                 </div>
                 <div class="prose prose-lg prose-invert max-w-none text-gray-400 font-light leading-relaxed">
                     <p
-                        class="mb-6 first-letter:text-5xl first-letter:font-display first-letter:text-primary first-letter:float-left first-letter:mr-3">
-                        <span class="italic text-white">Glasnost</span>, nghĩa là "công khai" và "minh bạch",
-                        là chính sách được Mikhail Gorbachev đưa ra. Tuy nhiên, những giờ và ngày đầu tiên sau vụ nổ tại
-                        Lò phản ứng số 4 đã phơi bày phản xạ che giấu thâm căn cố đế của hệ thống.
-                    </p>
-                    <p>
-                        Sự chậm trễ trong việc sơ tán—36 giờ đối với thành phố Pripyat—không phải là lỗi hậu cần, mà là
-                        lỗi chính trị và đạo đức. Các quan chức địa phương sợ báo cáo lên trên, và các quan chức trung
-                        ương sợ thừa nhận sự yếu kém với phương Tây. Chuỗi lừa dối này đã biến một tai nạn công nghiệp
-                        cục bộ thành thảm họa lục địa.
+                        class="mb-6 first-letter:text-5xl first-letter:font-display first-letter:text-primary first-letter:float-left first-letter:mr-3 text-justify">
+                        Thảm họa phơi bày mâu thuẫn giữa lý thuyết cải cách (Glasnost) và thực tế quan liêu. Những giờ
+                        đầu sau vụ nổ là chuỗi lừa dối thâm căn cố đế, biến một tai nạn công nghiệp thành dấu chấm hết
+                        cho sự tồn vong của một đế chế.
                     </p>
                 </div>
                 <div class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-px bg-white/10 border border-white/10">
@@ -175,7 +197,7 @@
                     </div>
                 </div>
             </section>
-            <section class="border-t border-b border-white/5 py-12" id="fallout-map">
+            <section class="border-t border-b border-white/5 py-12 reveal" id="fallout-map">
                 <div class="bg-black rounded-sm overflow-hidden relative group h-[600px] border border-white/10">
                     <img alt="Bản đồ lan truyền phóng xạ khắp Châu Âu"
                         class="w-full h-full object-cover opacity-40 grayscale group-hover:opacity-30 transition-opacity duration-1000"
@@ -221,7 +243,7 @@
                     <!-- Link removed -->
                 </div>
             </section>
-            <section id="impact">
+            <section id="impact" class="reveal">
                 <div class="flex items-center space-x-6 mb-8">
                     <span class="text-4xl font-display text-white/10 font-bold">02</span>
                     <h2 class="font-display text-3xl font-bold text-white tracking-wide">Sự Tàn Phá Kinh Tế Xã Hội</h2>
@@ -271,7 +293,7 @@
             <!-- Section removed -->
         </article>
     </main>
-    <footer class="border-t border-white/10 mt-20 py-16 bg-black text-gray-500">
+    <footer class="border-t border-white/10 mt-20 py-16 bg-black text-gray-500 reveal">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-12">
             <div class="col-span-1 md:col-span-2">
                 <span class="font-display text-2xl font-bold text-white tracking-widest">IVANIV</span>
@@ -301,13 +323,16 @@
     </footer>
 
     <a id="floating-next-btn" href="index7.html"
-        class="fixed top-1/2 right-8 -translate-y-1/2 bg-primary hover:bg-red-700 text-white p-4 rounded-full shadow-lg transition-all duration-300 z-50 flex items-center justify-center group">
+        class="fixed top-1/2 right-8 -translate-y-1/2 bg-transparent hover:bg-primary text-white p-4 rounded-full border border-white/20 hover:border-primary transition-all duration-300 z-50 flex items-center justify-center group backdrop-blur-sm">
         <span class="material-icons">arrow_forward</span>
     </a>
     <a id="floating-prev-btn" href="index5.html"
-        class="fixed top-1/2 left-8 -translate-y-1/2 bg-gray-800 hover:bg-gray-700 text-white p-4 rounded-full shadow-lg transition-all duration-300 z-50 flex items-center justify-center group border border-gray-600">
+        class="fixed top-1/2 left-8 -translate-y-1/2 bg-transparent hover:bg-primary text-white p-4 rounded-full border border-white/20 hover:border-primary transition-all duration-300 z-50 flex items-center justify-center group backdrop-blur-sm">
         <span class="material-icons">arrow_back</span>
     </a>
+    <script src="js/transitions.js"></script>
+
+
 </body>
 
 </html>

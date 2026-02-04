@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html class="dark" lang="vi">
 
 <head>
@@ -12,6 +12,7 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
         rel="stylesheet" />
+    <link href="css/animations.css" rel="stylesheet" />
     <script>
         tailwind.config = {
             darkMode: "class",
@@ -53,8 +54,9 @@
 </head>
 
 <body class="bg-background-dark text-text-dark font-body antialiased transition-colors duration-300">
+    <div class="page-transition-overlay"></div>
 
-    <header class="relative bg-black overflow-hidden h-[80vh] flex items-center justify-center">
+    <header class="relative bg-black overflow-hidden h-[80vh] flex items-center justify-center reveal">
         <div class="absolute inset-0 bg-black/40 z-10 pointer-events-none"></div>
         <div class="absolute inset-0 z-0">
             <img alt="Detail of Ilya Repin's Ivan the Terrible and His Son Ivan"
@@ -83,71 +85,33 @@
             <span class="material-icons text-primary/70 text-3xl">expand_more</span>
         </div>
     </header>
-    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 bg-background-dark relative">
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 bg-background-dark relative reveal">
         <div class="absolute top-0 left-0 right-0 h-64 bg-gradient-to-b from-black to-transparent pointer-events-none">
         </div>
-        <div class="relative z-10 flex items-center text-sm text-gray-500 mb-12 border-b border-gray-800 pb-4">
-            <a class="hover:text-primary transition-colors" href="index.html">Trang Chủ</a>
-            <span class="mx-2 text-gray-700">/</span>
-            <a class="hover:text-primary transition-colors" href="index10.html">Phân Tích</a>
-            <span class="mx-2 text-gray-700">/</span>
-            <span class="text-primary font-medium">Ivan Bạo Chúa</span>
-        </div>
-        <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-12">
-            <aside class="lg:col-span-3 space-y-8">
-                <div
-                    class="bg-surface-dark p-6 rounded border border-red-900/20 shadow-[0_0_15px_rgba(153,27,27,0.05)]">
-                    <h3
-                        class="font-display font-bold text-lg mb-4 text-primary border-b border-gray-800 pb-2 inline-block">
-                        Chi Tiết Tác Phẩm</h3>
-                    <dl class="space-y-4 text-sm text-gray-300">
-                        <div>
-                            <dt class="text-gray-500 text-xs uppercase tracking-wider">Tên Tác Phẩm</dt>
-                            <dd class="font-medium mt-1 font-display italic">Ivan Bạo Chúa và con trai Ivan vào ngày 16
-                                tháng 11 năm 1581</dd>
-                        </div>
-                        <div>
-                            <dt class="text-gray-500 text-xs uppercase tracking-wider">Họa Sĩ</dt>
-                            <dd class="font-medium mt-1">Ilya Repin</dd>
-                        </div>
-                        <div>
-                            <dt class="text-gray-500 text-xs uppercase tracking-wider">Năm</dt>
-                            <dd class="font-medium mt-1">1885</dd>
-                        </div>
-                        <div>
-                            <dt class="text-gray-500 text-xs uppercase tracking-wider">Phong Cách</dt>
-                            <dd class="font-medium mt-1">Hiện thực, Tranh lịch sử</dd>
-                        </div>
-                    </dl>
+        <!-- Breadcrumb removed -->
+        <div class="relative z-10 max-w-4xl mx-auto">
+            <!-- Metadata moved to top -->
+            <div
+                class="mb-12 grid grid-cols-2 md:grid-cols-4 gap-6 bg-surface-dark p-6 rounded border border-red-900/20 shadow-[0_0_15px_rgba(153,27,27,0.05)]">
+                <div>
+                    <dt class="text-gray-500 text-xs uppercase tracking-wider">Tên Tác Phẩm</dt>
+                    <dd class="font-medium mt-1 font-display italic text-gray-200">Ivan Bạo Chúa...</dd>
                 </div>
-                <div
-                    class="bg-surface-dark p-6 rounded border border-red-900/20 shadow-[0_0_15px_rgba(153,27,27,0.05)]">
-                    <h3
-                        class="font-display font-bold text-lg mb-4 text-primary border-b border-gray-800 pb-2 inline-block">
-                        Chủ Đề Liên Quan</h3>
-                    <ul class="space-y-3 text-sm text-gray-300">
-                        <li
-                            class="flex items-center group cursor-pointer hover:bg-white/5 p-2 -mx-2 rounded transition-colors">
-                            <span
-                                class="material-symbols-outlined text-primary text-base mr-2 group-hover:translate-x-1 transition-transform">chevron_right</span>
-                            <span class="group-hover:text-primary transition-colors">Bạo Lực Nhà Nước</span>
-                        </li>
-                        <li
-                            class="flex items-center group cursor-pointer hover:bg-white/5 p-2 -mx-2 rounded transition-colors">
-                            <span
-                                class="material-symbols-outlined text-primary text-base mr-2 group-hover:translate-x-1 transition-transform">chevron_right</span>
-                            <span class="group-hover:text-primary transition-colors">Chấn Thương Thế Hệ</span>
-                        </li>
-                        <li
-                            class="flex items-center group cursor-pointer hover:bg-white/5 p-2 -mx-2 rounded transition-colors">
-                            <span
-                                class="material-symbols-outlined text-primary text-base mr-2 group-hover:translate-x-1 transition-transform">chevron_right</span>
-                            <span class="group-hover:text-primary transition-colors">Cái Giá Của Quyền Lực</span>
-                        </li>
-                    </ul>
+                <div>
+                    <dt class="text-gray-500 text-xs uppercase tracking-wider">Họa Sĩ</dt>
+                    <dd class="font-medium mt-1 text-gray-200">Ilya Repin</dd>
                 </div>
-            </aside>
-            <article class="lg:col-span-9 space-y-12">
+                <div>
+                    <dt class="text-gray-500 text-xs uppercase tracking-wider">Năm</dt>
+                    <dd class="font-medium mt-1 text-gray-200">1885</dd>
+                </div>
+                <div>
+                    <dt class="text-gray-500 text-xs uppercase tracking-wider">Phong Cách</dt>
+                    <dd class="font-medium mt-1 text-gray-200">Hiện thực</dd>
+                </div>
+            </div>
+
+            <article class="space-y-12">
                 <section class="prose prose-invert prose-lg max-w-none">
                     <p class="lead text-2xl font-display text-gray-200 leading-relaxed border-l-4 border-primary pl-6">
                         Trong những hành lang ám ảnh của Phòng trưng bày Tretyakov treo một bức tranh gào thét trong sự
@@ -163,7 +127,7 @@
                         Giác: <span class="text-primary">Tranh Vẽ</span> vs. <span class="text-primary">Thực Tại</span>
                     </h2>
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-start">
-                        <div class="group relative">
+                        <div class="spotlight-card group relative">
                             <div class="overflow-hidden rounded shadow-lg mb-4 aspect-[4/3] ring-1 ring-gray-800">
                                 <img alt="Ivan the Terrible and His Son Ivan painting by Ilya Repin"
                                     class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 filter brightness-90 group-hover:brightness-100"
@@ -200,33 +164,16 @@
                     </div>
                 </section>
                 <section class="prose prose-invert max-w-none text-gray-300">
-                    <h3 class="text-primary font-display text-2xl">Ẩn Dụ Về Sự Sát Nhi (Filicide)</h3>
-                    <p>
-                        Cảnh tượng trong bức tranh của Repin—Ivan IV ôm chặt đứa con trai đang hấp hối, người mà ông vừa
-                        lỡ tay đánh trong một cơn thịnh nộ—đóng vai trò như một ẩn dụ mạnh mẽ cho cách Liên Xô xử lý
-                        thảm họa Chernobyl. Giống như Sa hoàng tự tay hủy hoại dòng dõi và tương lai triều đại của mình
-                        trong khoảnh khắc quyền lực mất kiểm soát, bộ máy Xô Viết đã hy sinh chính công dân của mình
-                        (những "đứa con") để bảo vệ ảo tưởng về sự hoàn hảo không thể sai lầm.
-                    </p>
-                    <p>
-                        Trong loạt phim ngắn của HBO, ngôn ngữ hình ảnh này được đan cài tinh tế vào cốt truyện. Cảnh
-                        những người dọn dẹp (liquidators), những người lính cứu hỏa và những người dân vô tội đối mặt
-                        với kẻ thù vô hình là một sự tái hiện chậm rãi cú đánh của Ivan. Nhà nước, với tư cách người cha
-                        quyền uy, đã giáng một vết thương chí mạng lên chính dân chúng của mình thông qua sự cẩu thả,
-                        bưng bít thông tin và việc đặt sĩ diện lên trên mạng sống con người.
+                    <h3 class="text-primary font-display text-2xl text-justify">Ẩn Dụ Về Sự Sát Nhi</h3>
+                    <p class="text-justify">
+                        Giống như Sa hoàng Ivan trong tranh Repin tự tay hủy hoại tương lai của mình, hệ thống Xô Viết
+                        đã tiêu thụ sinh mạng của giai cấp lao động để bảo vệ ảo tưởng quyền lực. Chernobyl đánh dấu
+                        "cuộc ly hôn chính thức" của Ukraine và Belarus khỏi một hình thái xã hội không còn an toàn.
                     </p>
                     <blockquote
-                        class="border-l-4 border-primary pl-6 italic text-gray-400 my-10 bg-surface-dark py-4 pr-4 rounded-r">
-                        "Bức tranh đã bị tấn công vào năm 1913 bởi một người mắc bệnh tâm thần, kẻ đã rạch nát khuôn mặt
-                        của Ivan. Nó lại bị tấn công một lần nữa vào năm 2018. Hình ảnh người cha giết con quá đau đớn,
-                        và có lẽ quá chân thực, để tâm thức quốc gia có thể đối diện một cách bình thản."
+                        class="border-l-4 border-primary pl-6 italic text-gray-400 my-10 bg-surface-dark py-4 pr-4 rounded-r text-justify">
+                        “Chernobyl đóng góp không nhỏ vào sự suy tàn của Liên Xô” — Mikhail Gorbachev (2006).
                     </blockquote>
-                    <p>
-                        Sự so sánh còn vượt xa những tương đồng về mặt hình ảnh. Biểu cảm của Ivan là sự nhận thức đột
-                        ngột, kinh hoàng về những gì mình đã gây ra. Trong <em>Chernobyl</em>, Legasov và Shcherbina đại
-                        diện cho nỗi kinh hoàng dần hiện rõ này—sự nhận ra rằng hệ thống mà họ phục vụ đã tạo ra một con
-                        quái vật đang ăn mòn chính họ. "Cái giá của sự dối trá" chính là máu của người con.
-                    </p>
                 </section>
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-6 my-12">
                     <div class="relative group overflow-hidden rounded h-56 ring-1 ring-gray-800">
@@ -257,32 +204,11 @@
                         </div>
                     </div>
                 </div>
-                <div class="border-t border-gray-800 pt-10 mt-12 flex justify-between items-center text-sm">
-                    <a class="flex items-center text-gray-500 hover:text-primary transition-colors group"
-                        href="index8.html">
-                        <span
-                            class="material-symbols-outlined mr-3 group-hover:-translate-x-1 transition-transform">arrow_back</span>
-                        <div>
-                            <div class="text-xs uppercase tracking-widest text-gray-600">Phân Tích Trước</div>
-                            <div class="font-display font-medium text-lg text-gray-300 group-hover:text-white mt-1">Cây
-                                Cầu Tử Thần</div>
-                        </div>
-                    </a>
-                    <a class="flex items-center text-right text-gray-500 hover:text-primary transition-colors group"
-                        href="index10.html">
-                        <div>
-                            <div class="text-xs uppercase tracking-widest text-gray-600">Phân Tích Tiếp</div>
-                            <div class="font-display font-medium text-lg text-gray-300 group-hover:text-white mt-1">Lời
-                                Tiên Tri Ngôi Sao Ngải Cứu</div>
-                        </div>
-                        <span
-                            class="material-symbols-outlined ml-3 group-hover:translate-x-1 transition-transform">arrow_forward</span>
-                    </a>
-                </div>
+                <!-- Navigation links removed -->
             </article>
         </div>
     </main>
-    <footer class="bg-black border-t border-red-900/30 py-16 relative">
+    <footer class="bg-black border-t border-red-900/30 py-16 relative reveal">
         <div
             class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-primary/5 via-black to-black pointer-events-none">
         </div>
@@ -324,13 +250,16 @@
     </footer>
 
     <a id="floating-next-btn" href="index10.html"
-        class="fixed top-1/2 right-8 -translate-y-1/2 bg-primary hover:bg-red-700 text-white p-4 rounded-full shadow-lg transition-all duration-300 z-50 flex items-center justify-center group">
+        class="fixed top-1/2 right-8 -translate-y-1/2 bg-transparent hover:bg-primary text-white p-4 rounded-full border border-white/20 hover:border-primary transition-all duration-300 z-50 flex items-center justify-center group backdrop-blur-sm">
         <span class="material-icons">arrow_forward</span>
     </a>
     <a id="floating-prev-btn" href="index8.html"
-        class="fixed top-1/2 left-8 -translate-y-1/2 bg-gray-800 hover:bg-gray-700 text-white p-4 rounded-full shadow-lg transition-all duration-300 z-50 flex items-center justify-center group border border-gray-600">
+        class="fixed top-1/2 left-8 -translate-y-1/2 bg-transparent hover:bg-primary text-white p-4 rounded-full border border-white/20 hover:border-primary transition-all duration-300 z-50 flex items-center justify-center group backdrop-blur-sm">
         <span class="material-icons">arrow_back</span>
     </a>
+    <script src="js/transitions.js"></script>
+
+
 </body>
 
 </html>

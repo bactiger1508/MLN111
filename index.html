@@ -1,5 +1,5 @@
-﻿<!DOCTYPE html>
-<html lang="vi">
+<!DOCTYPE html>
+<html class="dark" lang="vi">
 
 <head>
     <meta charset="utf-8" />
@@ -49,6 +49,7 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
         rel="stylesheet" />
+    <link href="css/animations.css" rel="stylesheet" />
     <style>
         .hero-overlay {
             background: linear-gradient(180deg, rgba(5, 5, 5, 0.4) 0%, rgba(5, 5, 5, 0.8) 60%, rgba(5, 5, 5, 1) 100%);
@@ -79,8 +80,9 @@
 </head>
 
 <body class="bg-background-page text-text-main font-sans antialiased selection:bg-primary selection:text-white">
+    <div class="page-transition-overlay"></div>
 
-    <header class="relative h-screen flex items-center justify-center overflow-hidden">
+    <header class="relative h-screen flex items-center justify-center overflow-hidden reveal">
         <div class="absolute inset-0 z-0">
             <img alt="Lò phản ứng hạt nhân bị phá hủy trong bóng tối với ánh sáng xanh mờ ảo"
                 class="w-full h-full object-cover filter brightness-50 contrast-125 grayscale-[30%]"
@@ -94,9 +96,9 @@
         <div class="relative z-10 text-center px-4 max-w-5xl mx-auto mt-16">
             <h2 class="text-primary font-bold tracking-[0.3em] uppercase text-xs md:text-sm mb-6 animate-fade-in-up">Một
                 Nghiên Cứu Triết Học</h2>
-            <h1 class="font-display font-bold text-5xl md:text-7xl lg:text-8xl text-white mb-8 tracking-tighter leading-none drop-shadow-2xl animate-fade-in-up"
-                style="animation-delay: 0.2s;">
-                Giá Trị Của <br /> <span class="text-gray-400 italic">Những Lời Dối Trá</span>
+            <h1 class="font-display text-5xl md:text-7xl font-bold mb-6 text-white leading-tight drop-shadow-2xl">
+                Giá Trị Của <br /> <span class="text-primary italic glitch" data-text="Những Lời Dối Trá">Những Lời Dối
+                    Trá</span>
             </h1>
             <p class="text-lg md:text-xl text-gray-400 mb-12 max-w-2xl mx-auto font-light leading-relaxed animate-fade-in-up"
                 style="animation-delay: 0.4s;">
@@ -116,9 +118,9 @@
             <span class="material-icons text-white text-3xl">expand_more</span>
         </div>
     </header>
-    <section class="py-24 bg-background-page border-b border-gray-900">
+    <section class="py-24 bg-background-page border-b border-gray-900 reveal">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <span class="material-symbols-outlined text-5xl text-gray-700 mb-6 font-light">format_quote</span>
+
             <p class="font-display text-2xl md:text-3xl italic text-gray-300 leading-relaxed font-light">
                 "Làm khoa học nghĩa là ngây thơ. Chúng ta quá tập trung tìm kiếm sự thật đến nỗi không nhận ra có bao
                 nhiêu kẻ không muốn ta tìm thấy nó."
@@ -127,13 +129,14 @@
             <p class="text-xs text-primary mt-4 uppercase tracking-widest font-semibold">- Valery Legasov</p>
         </div>
     </section>
-    <section class="py-24 bg-background-card" id="pillars">
+    <section class="py-24 bg-background-card reveal" id="pillars">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-20">
                 <h2 class="font-display text-3xl md:text-5xl font-bold text-white mb-6">Giải Phẫu Một Thảm Họa</h2>
-                <p class="text-gray-400 max-w-2xl mx-auto font-light text-lg">
-                    Thảm họa không chỉ đơn thuần là vấn đề kỹ thuật; nó là đỉnh điểm của những thất bại mang tính hệ
-                    thống bắt rễ sâu trong cấu trúc xã hội Xô Viết.
+                <p class="text-gray-400 max-w-3xl mx-auto font-light text-lg text-justify leading-relaxed">
+                    Chernobyl không chỉ là một sự cố kỹ thuật; đó là biểu tượng của sự sụp đổ hệ thống. Qua lăng kính
+                    triết học và lịch sử, chúng tôi phân tích cách các cấu trúc xã hội đã tạo nên thảm họa và ngược lại,
+                    cách thảm họa đã làm sụp đổ chính những cấu trúc đó.
                 </p>
             </div>
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-10">
@@ -227,14 +230,12 @@
             </div>
         </div>
     </section>
-    <section class="py-24 relative overflow-hidden bg-[#0a0a0a]">
+    <section class="py-24 relative overflow-hidden bg-[#0a0a0a] reveal">
         <div class="absolute inset-0 opacity-5"
             style="background-image: url('data:image/svg+xml,%3Csvg width=\'60\' height=\'60\' viewBox=\'0 0 60 60\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'none\' fill-rule=\'evenodd\'%3E%3Cg fill=\'%238a2424\' fill-opacity=\'1\'%3E%3Cpath d=\'M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z\'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E');">
         </div>
         <div class="max-w-5xl mx-auto px-4 relative z-10 text-center">
-            <div class="inline-block p-1 border border-primary/30 rounded-full mb-8">
-                <div class="w-2 h-2 bg-primary rounded-full animate-pulse"></div>
-            </div>
+            <div class="mb-8"></div>
             <h2 class="font-display text-3xl md:text-5xl font-bold mb-8 leading-tight text-white drop-shadow-lg">
                 "Mỗi lời nói dối chúng ta nói ra đều mắc nợ sự thật. Sớm hay muộn món nợ đó cũng phải trả."
             </h2>
@@ -246,7 +247,7 @@
             </div>
         </div>
     </section>
-    <section class="py-20 bg-background-page">
+    <section class="py-20 bg-background-page reveal">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex flex-col md:flex-row justify-between items-end mb-12 border-b border-gray-900 pb-6">
                 <div>
@@ -313,7 +314,7 @@
             </div>
         </div>
     </section>
-    <footer class="bg-black text-gray-400 border-t border-primary/30">
+    <footer class="bg-black text-gray-400 border-t border-primary/30 reveal">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
                 <div class="col-span-1 lg:col-span-2 pr-8">
@@ -356,9 +357,10 @@
     </footer>
 
     <a id="floating-next-btn" href="index2.html"
-        class="fixed top-1/2 right-8 -translate-y-1/2 bg-primary hover:bg-red-700 text-white p-4 rounded-full shadow-lg transition-all duration-300 z-50 flex items-center justify-center group">
+        class="fixed top-1/2 right-8 -translate-y-1/2 bg-transparent hover:bg-primary text-white p-4 rounded-full border border-white/20 hover:border-primary transition-all duration-300 z-50 flex items-center justify-center group backdrop-blur-sm">
         <span class="material-icons">arrow_forward</span>
     </a>
+    <script src="js/transitions.js"></script>
 </body>
 
 </html>

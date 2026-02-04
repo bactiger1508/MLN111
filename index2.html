@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html class="dark" lang="vi">
 
 <head>
@@ -10,6 +10,7 @@
         href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&amp;family=Roboto+Mono:wght@300;400;500&amp;family=Inter:wght@300;400;600&amp;display=swap"
         rel="stylesheet" />
     <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+    <link href="css/animations.css" rel="stylesheet" />
     <script>
         tailwind.config = {
             darkMode: "class",
@@ -106,9 +107,10 @@
 
 <body
     class="bg-background-dark text-text-dark font-body relative antialiased selection:bg-primary selection:text-white">
+    <div class="page-transition-overlay"></div>
     <div class="grain-overlay"></div>
 
-    <main class="pt-24 pb-16 min-h-screen">
+    <main class="pt-24 pb-16 min-h-screen reveal">
         <header class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-16">
             <div class="border-l-4 border-primary pl-6 py-4">
                 <span class="font-mono text-primary text-sm uppercase tracking-widest mb-2 block">Chuỗi Phân Tích • Phần
@@ -123,7 +125,7 @@
                 </p>
             </div>
         </header>
-        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
                 <aside class="lg:col-span-5 relative">
                     <div class="sticky top-32 space-y-8">
@@ -195,21 +197,19 @@
                         của một khế ước xã hội. Nó phơi bày hố sâu ngăn cách giữa những người ra lệnh và những người
                         phải chết khi thực hiện chúng.
                     </p>
-                    <h2 class="text-white">Sự Phân Chia Của Người Thanh Trừng</h2>
-                    <p>
-                        Ngay sau vụ nổ tại Lò phản ứng số 4, bộ máy Xô Viết đã huy động tổng lực. Nhưng sự huy động ở
-                        Liên Xô là một bài tập theo chiều dọc nghiêm ngặt. Các liquidator (người thanh trừng)—lính cứu
-                        hỏa, thợ mỏ, binh lính và tình nguyện viên—đại diện cho cơ sở vô sản. Họ là những người trực
-                        tiếp chạm tay vào thảm họa.
+                    <h2 class="text-white">1.1 Bối cảnh và sự kiện</h2>
+                    <p class="text-justify">
+                        26/04/1986, lò phản ứng số 4 phát nổ, trở thành thảm họa hạt nhân tồi tệ nhất lịch sử. Đám mây
+                        phóng xạ lan rộng khắp Liên Xô và Châu Âu, buộc hơn 336.000 người phải sơ tán. Khoảng 60% lượng
+                        bụi phóng xạ đã trút xuống Belarus, để lại nỗi ám ảnh kéo dài qua nhiều thế hệ.
                     </p>
-                    <p>
-                        Như được miêu tả trong các <a href="index10.html">tài liệu lịch sử</a>, những người đàn ông này
-                        làm việc
-                        trong điều kiện thách thức mọi giới hạn sinh học. Họ xúc than chì phóng xạ trong 90 giây mỗi
-                        lần, cơ thể hấp thụ liều lượng bức xạ cả đời chỉ trong khoảnh khắc. Họ được gọi là "bio-robot"
-                        (robot sinh học) không phải vì sự tôn kính, mà vì tính hữu dụng tàn nhẫn. Khi các xe tự hành mặt
-                        trăng của Đức, Nhật và Nga thất bại do bức xạ gamma dữ dội, nhà nước đã chuyển sang nguồn tài
-                        nguyên dồi dào nhất và rẻ mạt nhất của mình: da thịt con người.
+                    <p class="text-justify">
+                        Hiện tượng tan chảy hạt nhân gây ra một đám mây phóng xạ rộng tới Nga, Belarus và Ukraina. Ô
+                        nhiễm từ tai nạn Chernobyl lan ra các vùng nông thôn xung quanh ở mức độ khác nhau, tùy thuộc
+                        vào điều kiện thời tiết. 203 người phải vào viện ngay lập tức. Đa số họ là các nhân viên cứu hỏa
+                        và những người cứu nạn tìm cách kiểm soát vụ tai nạn, họ không hiểu rõ mức độ nguy hiểm của việc
+                        bị nhiễm phóng xạ từ khói. 135.000 người phải sơ tán khỏi vùng, gồm 50.000 người từ thị trấn
+                        Pripyat cạnh đó.
                     </p>
                     <blockquote
                         class="bg-surface-dark p-6 border-l-4 border-primary italic my-8 text-gray-200 shadow-lg">
@@ -275,7 +275,7 @@
         </section>
         <!-- Section removed -->
     </main>
-    <footer class="bg-black border-t border-gray-800 py-12">
+    <footer class="bg-black border-t border-gray-800 py-12 reveal">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center">
             <div class="flex items-center space-x-2 mb-4 md:mb-0">
                 <span class="material-icons text-gray-600">science</span>
@@ -309,13 +309,16 @@
     </script>
 
     <a id="floating-next-btn" href="index3.html"
-        class="fixed top-1/2 right-8 -translate-y-1/2 bg-primary hover:bg-red-700 text-white p-4 rounded-full shadow-lg transition-all duration-300 z-50 flex items-center justify-center group">
+        class="fixed top-1/2 right-8 -translate-y-1/2 bg-transparent hover:bg-primary text-white p-4 rounded-full border border-white/20 hover:border-primary transition-all duration-300 z-50 flex items-center justify-center group backdrop-blur-sm">
         <span class="material-icons">arrow_forward</span>
     </a>
     <a id="floating-prev-btn" href="index.html"
-        class="fixed top-1/2 left-8 -translate-y-1/2 bg-gray-800 hover:bg-gray-700 text-white p-4 rounded-full shadow-lg transition-all duration-300 z-50 flex items-center justify-center group border border-gray-600">
+        class="fixed top-1/2 left-8 -translate-y-1/2 bg-transparent hover:bg-primary text-white p-4 rounded-full border border-white/20 hover:border-primary transition-all duration-300 z-50 flex items-center justify-center group backdrop-blur-sm">
         <span class="material-icons">arrow_back</span>
     </a>
+    <script src="js/transitions.js"></script>
+
+
 </body>
 
 </html>

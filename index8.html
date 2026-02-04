@@ -15,6 +15,7 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
         rel="stylesheet" />
+    <link href="css/animations.css" rel="stylesheet" />
     <script>
         tailwind.config = {
             darkMode: "class",
@@ -55,9 +56,10 @@
 
 <body
     class="bg-background-light dark:bg-background-dark text-gray-900 dark:text-gray-100 font-sans antialiased transition-colors duration-300">
+    <div class="page-transition-overlay"></div>
 
     <header
-        class="relative bg-surface-light dark:bg-surface-dark overflow-hidden border-b border-gray-200 dark:border-gray-800">
+        class="relative bg-surface-light dark:bg-surface-dark overflow-hidden border-b border-gray-200 dark:border-gray-800 reveal">
         <div class="absolute inset-0">
             <div
                 class="absolute inset-0 bg-gradient-to-r from-background-light via-transparent to-background-light dark:from-background-dark dark:via-transparent dark:to-background-dark z-10">
@@ -83,7 +85,7 @@
             </div>
         </div>
     </header>
-    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 reveal">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 mb-24">
             <div class="lg:col-span-5 space-y-8">
                 <div>
@@ -93,10 +95,10 @@
                         Trung tâm &amp; Ngoại vi
                     </h2>
                     <div class="prose dark:prose-invert text-gray-600 dark:text-gray-400">
-                        <p>
-                            Thảm họa đã hé lộ một địa lý quyền lực tàn khốc. Các quyết định được đưa ra tại Điện
-                            Kremlin, cách xa hàng trăm dặm, trong khi bụi phóng xạ chết người lại lắng xuống không đồng
-                            đều trên những cánh đồng của Ukraina và những khu rừng của Belarus.
+                        <p class="text-justify">
+                            Thảm họa là "ngòi nổ" cho sự rạn nứt giữa Moscow và các nước thành viên. Trong khi mệnh lệnh
+                            từ Nga ưu tiên uy tín hệ thống, người dân Ukraine và Belarus phải gánh chịu hậu quả phóng xạ
+                            nặng nề nhất. Niềm tin dân tộc đã bị phản bội.
                         </p>
                         <p>
                             Sự bất cân xứng này đã thổi bùng lên ý thức dân tộc. "Khế ước xã hội" của Liên Xô—sự bảo vệ
@@ -337,7 +339,7 @@
         </div>
         <!-- Section removed -->
     </main>
-    <footer class="bg-surface-light dark:bg-surface-dark border-t border-gray-200 dark:border-gray-800 py-12">
+    <footer class="bg-surface-light dark:bg-surface-dark border-t border-gray-200 dark:border-gray-800 py-12 reveal">
         <div
             class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
             <div class="flex items-center gap-2">
@@ -352,13 +354,16 @@
     </footer>
 
     <a id="floating-next-btn" href="index9.html"
-        class="fixed top-1/2 right-8 -translate-y-1/2 bg-primary hover:bg-red-700 text-white p-4 rounded-full shadow-lg transition-all duration-300 z-50 flex items-center justify-center group">
+        class="fixed top-1/2 right-8 -translate-y-1/2 bg-transparent hover:bg-primary text-white p-4 rounded-full border border-white/20 hover:border-primary transition-all duration-300 z-50 flex items-center justify-center group backdrop-blur-sm">
         <span class="material-icons">arrow_forward</span>
     </a>
     <a id="floating-prev-btn" href="index7.html"
-        class="fixed top-1/2 left-8 -translate-y-1/2 bg-gray-800 hover:bg-gray-700 text-white p-4 rounded-full shadow-lg transition-all duration-300 z-50 flex items-center justify-center group border border-gray-600">
+        class="fixed top-1/2 left-8 -translate-y-1/2 bg-transparent hover:bg-primary text-white p-4 rounded-full border border-white/20 hover:border-primary transition-all duration-300 z-50 flex items-center justify-center group backdrop-blur-sm">
         <span class="material-icons">arrow_back</span>
     </a>
+    <script src="js/transitions.js"></script>
+
+
 </body>
 
 </html>

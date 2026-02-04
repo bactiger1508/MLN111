@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html class="dark" lang="vi">
 
 <head>
@@ -10,6 +10,7 @@
         href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&amp;family=Roboto+Mono:wght@300;400;500&amp;family=Inter:wght@300;400;500;600&amp;display=swap"
         rel="stylesheet" />
     <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+    <link href="css/animations.css" rel="stylesheet" />
     <script>
         tailwind.config = {
             darkMode: "class",
@@ -23,287 +24,170 @@
                         "surface-dark": "#121212",
                         "text-light": "#E4E4E7",
                         "text-dark": "#A1A1AA",
-                        "muted-light": "#A1A1AA",
-                        "muted-dark": "#71717A",
-                        "paper": "#E3DAC9",
-                        "paper-ink": "#3f3025",
                     },
                     fontFamily: {
                         display: ["Playfair Display", "serif"],
                         sans: ["Inter", "sans-serif"],
                         mono: ["Roboto Mono", "monospace"],
                     },
-                    borderRadius: {
-                        DEFAULT: "0.5rem",
-                        'xl': '1rem',
-                        '2xl': '1.5rem',
-                    },
+                    backgroundImage: {
+                        'noise': "url('data:image/svg+xml,%3Csvg viewBox=%220 0 200 200%22 xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cfilter id=%22noiseFilter%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%220.65%22 numOctaves=%223%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23noiseFilter)%22 opacity=%220.05%22/%3E%3C/svg%3E')",
+                    }
                 },
             },
         };
     </script>
     <style>
         .ferris-bg {
-            background-image: linear-gradient(to bottom, rgba(9, 9, 11, 0.7), rgba(9, 9, 11, 1)), url(https://lh3.googleusercontent.com/aida-public/AB6AXuApfkU3mQ_B_bKLy0hAMUAqSKHDuP1uq7pwW6SKNpRHRj2BttXtNF-4qusyIlPcE8glGzv8gZgcAquGU_LBh-gqc6tWvfpcbWOz82jx3-NFx8Xz5PGj2xg-uivcLuLctOZYvl6ioN4b96pRciEufNC_BoFnE7Iyvc_zoPlZn00wkBAExXzYjk9nbBc7nDvg7FUMdzMUmWqijC2a0xm6uaIMhyVlwvTAxpyth4UpsG-_oB-DywEmHZXTuxTF6yRYSU2Q2PO93MDRRd0);
+            background-image: linear-gradient(to bottom, rgba(5, 5, 5, 0.3), rgba(5, 5, 5, 1)), url(https://lh3.googleusercontent.com/aida-public/AB6AXuApfkU3mQ_B_bKLy0hAMUAqSKHDuP1uq7pwW6SKNpRHRj2BttXtNF-4qusyIlPcE8glGzv8gZgcAquGU_LBh-gqc6tWvfpcbWOz82jx3-NFx8Xz5PGj2xg-uivcLuLctOZYvl6ioN4b96pRciEufNC_BoFnE7Iyvc_zoPlZn00wkBAExXzYjk9nbBc7nDvg7FUMdzMUmWqijC2a0xm6uaIMhyVlwvTAxpyth4UpsG-_oB-DywEmHZXTuxTF6yRYSU2Q2PO93MDRRd0);
             background-size: cover;
             background-position: center;
             background-attachment: fixed
         }
-
-        .burnt-paper-bg {
-            background-color: #E3DAC9;
-            box-shadow: inset 0 0 60px rgba(63, 48, 37, 0.4), 0 20px 25px -5px rgba(0, 0, 0, 0.5), 0 10px 10px -5px rgba(0, 0, 0, 0.3);
-            border: 1px solid #d4c5b0;
-        }
-
-        .alien-sprout {
-            filter: sepia(0.2) hue-rotate(260deg) saturate(1.8) contrast(1.2) brightness(0.8);
-        }
-
-        ::-webkit-scrollbar {
-            width: 8px
-        }
-
-        ::-webkit-scrollbar-track {
-            background: #18181b
-        }
-
-        ::-webkit-scrollbar-thumb {
-            background: #52525b;
-            border-radius: 4px
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-
-        .page-animate {
-            animation: pageFadeIn 0.8s ease-out forwards;
-            opacity: 0;
-        }
-
-        @keyframes pageFadeIn {
-            from {
-                opacity: 0;
-                transform: translateY(10px);
-            }
-
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
     </style>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
-        rel="stylesheet" />
 </head>
 
-<body class="bg-background-dark text-text-light font-sans antialiased transition-colors duration-300">
+<body
+    class="bg-background-dark text-text-light font-sans antialiased transition-colors duration-300 min-h-screen bg-noise selection:bg-primary selection:text-white">
+    <div class="page-transition-overlay"></div>
+
     <div class="page-animate">
         <header
-            class="relative ferris-bg text-white py-24 md:py-32 flex flex-col items-center justify-center text-center px-4">
-            <div class="max-w-4xl mx-auto space-y-6 animate-fade-in-up">
+            class="relative ferris-bg text-white min-h-[80vh] flex flex-col items-center justify-center text-center px-4 reveal">
+            <div class="max-w-4xl mx-auto space-y-8 animate-fade-in-up">
                 <span
-                    class="inline-block py-1 px-3 rounded-full bg-primary/20 border border-primary text-primary text-xs font-mono tracking-widest uppercase mb-2">Phần
-                    10 / 10</span>
-                <h1 class="font-display text-4xl md:text-6xl lg:text-7xl font-bold leading-tight drop-shadow-lg">
-                    Di Sản Của Sự Tha Hóa
+                    class="inline-block py-1 px-4 rounded-full bg-black/50 border border-white/10 text-gray-400 text-xs font-mono tracking-[0.3em] uppercase backdrop-blur-md">
+                    Phần 10 / 10
+                </span>
+                <h1 class="font-display text-5xl md:text-7xl lg:text-8xl font-bold leading-tight drop-shadow-2xl">
+                    Di Sản Của <br /><span class="text-primary italic font-normal">Sự Tha Hóa</span>
                 </h1>
-                <p class="text-lg md:text-xl text-gray-300 max-w-2xl mx-auto font-light leading-relaxed">
+                <p
+                    class="text-lg md:text-xl text-gray-300 max-w-2xl mx-auto font-light leading-relaxed mix-blend-screen opacity-90">
                     Suy ngẫm về sức nặng triết học của Chernobyl, nơi sự sụp đổ của chân lý đối mặt với thực tế tàn khốc
-                    của
-                    vật lý hạt nhân.
+                    của vật lý hạt nhân.
                 </p>
             </div>
-            <div class="absolute bottom-10 left-0 w-full flex justify-center animate-bounce z-10 opacity-70">
-                <span class="material-icons text-white text-3xl">expand_more</span>
+
+            <div class="absolute bottom-12 left-1/2 -translate-x-1/2 animate-bounce opacity-50">
+                <span class="material-icons text-white text-4xl">keyboard_arrow_down</span>
             </div>
         </header>
-        <main class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-24">
+
+        <main class="max-w-4xl mx-auto px-6 py-24 space-y-32 reveal">
             <section class="prose prose-lg prose-invert mx-auto">
-                <h2 class="font-display text-3xl text-white mb-8 border-l-4 border-primary pl-4">Những Suy Ngẫm Cuối
-                    Cùng</h2>
-                <p class="text-gray-300 leading-loose">
-                    Bi kịch Chernobyl không chỉ là một tai nạn công nghiệp; đó là sự thất bại thảm
-                    khốc của một hệ thống được xây dựng trên sự che giấu và dối trá. Như chúng
-                    ta đã khám phá qua lăng kính những cuộn băng của Valery Legasov và hồ sơ lịch sử,
-                    vụ nổ lõi lò phản ứng đã được báo trước bởi một "vụ nổ" của sự im lặng
-                    kéo dài hàng thập kỷ.
+                <h2 class="font-display text-3xl text-white mb-12 flex items-center">
+                    <span class="w-12 h-[1px] bg-primary mr-4"></span>
+                    Những Suy Ngẫm Cuối Cùng
+                </h2>
+
+                <p class="text-gray-300 leading-loose text-lg text-justify">
+                    Chernobyl là hình ảnh thu nhỏ cho sự sụp đổ của một ảo tưởng. Một vụ nổ không chỉ phá hủy lò phản
+                    ứng mà còn xóa sổ niềm tin vào một hệ thống đã tha hóa. Đó là bản án tử hình cho một thời đại xây
+                    dựng trên dối trá.
                 </p>
-                <blockquote
-                    class="bg-surface-light p-6 rounded-r-xl border-l-4 border-primary italic font-display text-xl text-gray-200 my-8 shadow-sm">
-                    "Mỗi lời nói dối chúng ta nói ra đều mắc nợ sự thật. Sớm hay muộn món nợ đó
-                    cũng phải trả."
-                </blockquote>
-                <p class="text-gray-300 leading-loose">
-                    Nhìn lại vòng đu quay Pripyat phủ đầy cây cỏ, đóng băng trong thời gian, chúng ta
-                    được nhắc nhở rằng hậu quả của sự ngạo mạn công nghệ có thể tồn tại lâu
-                    hơn cả các nền văn minh. Vùng Cách ly đứng đó như một tượng đài vĩnh cửu cho
-                    sự cần thiết của sự minh bạch trong việc quản trị các công nghệ nguy hiểm.
-                </p>
-                <figure class="mt-12 mb-8">
-                    <div class="overflow-hidden rounded-xl shadow-2xl border border-gray-800">
-                        <img alt="Mầm xanh kỳ dị vươn lên từ bê tông nứt nẻ"
-                            class="w-full h-96 object-cover alien-sprout transform hover:scale-105 transition-transform duration-700"
+
+                <figure class="mt-16 group">
+                    <div class="overflow-hidden rounded-sm relative">
+                        <div
+                            class="absolute inset-0 bg-primary/20 mix-blend-overlay opacity-0 group-hover:opacity-100 transition-opacity duration-700 z-10">
+                        </div>
+                        <img alt="Alien sprout from concrete"
+                            class="w-full h-[500px] object-cover filter contrast-125 grayscale group-hover:grayscale-0 transition-all duration-1000 transform group-hover:scale-105"
                             src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVG_xc3xYeUHq9Oxmm6FgdZxd8hEftEgIMXY6Gx4SZbpouDhCAJDz_lsGVs53iLsvSEzsz8Qu62igmA0_uL3lFYLUEnCwa4xbWdcLSDEC_PIK6OYEn2Zd5rd4x90WNghr1B8QZ-VQ7PGxEq8gGCdvpijnuafakeS8yZaBFJauLvzxKat-qFFQkX7ATRoD4_CKadUD39BYMCnZD5I11_-mHmaPuOZ88SWVsSQw497qYM_9gFeyIh60PpgYmNmuTh7GbhVZf_WlZKBk" />
                     </div>
-                    <figcaption class="text-center text-sm text-primary/80 italic mt-4 font-mono">
-                        Sự sống hồi sinh từ tro tàn phóng xạ — một lời nhắc nhở lặng lẽ về sự
-                        kiên cường và cái giá phải trả.
+                    <figcaption class="text-center text-xs text-primary/60 uppercase tracking-widest mt-6">
+                        Sự sống hồi sinh từ tro tàn phóng xạ
                     </figcaption>
                 </figure>
             </section>
-            <section class="burnt-paper-bg rounded-sm shadow-xl overflow-hidden relative">
-                <div class="px-8 py-8 border-b border-[#cfc0a8] flex items-center justify-between bg-[#dcd0b9]/30">
-                    <h3 class="font-display text-2xl font-bold text-paper-ink flex items-center gap-3">
-                        <span class="material-icons text-[#8c6b50]">menu_book</span>
-                        Danh Mục Tài Liệu Tham Khảo
+
+            <!-- Redesigned Bibliography: Dark Card Style -->
+            <section
+                class="bg-surface-dark border border-white/5 rounded-2xl overflow-hidden relative shadow-2xl reveal">
+                <!-- Decorative Glow -->
+                <div
+                    class="absolute top-0 right-0 w-64 h-64 bg-primary/5 rounded-full blur-[100px] pointer-events-none">
+                </div>
+
+                <div
+                    class="px-8 py-8 border-b border-white/5 flex items-center justify-between bg-black/20 backdrop-blur-md">
+                    <h3 class="font-display text-2xl font-medium text-white flex items-center gap-4">
+                        <span class="material-icons text-primary opacity-80">library_books</span>
+                        Tài Liệu Tham Khảo
                     </h3>
                     <span
-                        class="text-xs font-mono text-[#5c4a3d] bg-[#d1c4ae] px-2 py-1 rounded border border-[#bfae95]">Định
-                        dạng ISO 690</span>
+                        class="text-[10px] font-mono text-gray-500 uppercase border border-gray-800 px-2 py-1 rounded">ISO
+                        690 // CONFIDENTIAL</span>
                 </div>
-                <div class="p-8 sm:p-12">
-                    <ul class="space-y-8">
-                        <li class="group flex gap-4 items-start pb-6 border-b border-[#d6c7b2] last:border-0 last:pb-0">
-                            <span
-                                class="flex-shrink-0 h-8 w-8 rounded-full bg-[#8c6b50]/10 text-[#8c6b50] flex items-center justify-center font-mono text-sm font-bold mt-1 border border-[#8c6b50]/20">1</span>
-                            <div class="flex-1">
-                                <p class="text-paper-ink text-lg leading-relaxed">
-                                    <span class="font-bold uppercase tracking-wide">HIGGINBOTHAM, Adam.</span>
-                                    <span class="italic">Midnight in Chernobyl: The Untold Story of the World's Greatest
-                                        Nuclear Disaster.</span>
-                                    New York: Simon &amp; Schuster, 2019. ISBN 978-1-5011-3461-6.
-                                </p>
-                                <div class="mt-3 flex gap-2">
-                                    <span
-                                        class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-[#8c6b50]/10 text-[#5c4a3d] border border-[#8c6b50]/20">Lịch
-                                        sử</span>
-                                    <span
-                                        class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-[#8c6b50]/10 text-[#5c4a3d] border border-[#8c6b50]/20">Phi
-                                        hư cấu</span>
-                                </div>
-                            </div>
-                        </li>
-                        <li class="group flex gap-4 items-start pb-6 border-b border-[#d6c7b2] last:border-0 last:pb-0">
-                            <span
-                                class="flex-shrink-0 h-8 w-8 rounded-full bg-[#8c6b50]/10 text-[#8c6b50] flex items-center justify-center font-mono text-sm font-bold mt-1 border border-[#8c6b50]/20">2</span>
-                            <div class="flex-1">
-                                <p class="text-paper-ink text-lg leading-relaxed">
-                                    <span class="font-bold uppercase tracking-wide">ALEXIEVICH, Svetlana.</span>
-                                    <span class="italic">Voices from Chernobyl: The Oral History of a Nuclear
-                                        Disaster.</span>
-                                    Dịch bởi Keith Gessen. London: Dalkey Archive Press, 2005. ISBN 978-1-56478-401-8.
-                                </p>
-                                <div class="mt-3 flex gap-2">
-                                    <span
-                                        class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-[#8c6b50]/10 text-[#5c4a3d] border border-[#8c6b50]/20">Lịch
-                                        sử truyền miệng</span>
-                                    <span
-                                        class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-[#8c6b50]/10 text-[#5c4a3d] border border-[#8c6b50]/20">Giải
-                                        Nobel</span>
-                                </div>
-                            </div>
-                        </li>
-                        <li class="group flex gap-4 items-start pb-6 border-b border-[#d6c7b2] last:border-0 last:pb-0">
-                            <span
-                                class="flex-shrink-0 h-8 w-8 rounded-full bg-[#8c6b50]/10 text-[#8c6b50] flex items-center justify-center font-mono text-sm font-bold mt-1 border border-[#8c6b50]/20">3</span>
-                            <div class="flex-1">
-                                <p class="text-paper-ink text-lg leading-relaxed">
-                                    <span class="font-bold uppercase tracking-wide">PLOKHY, Serhii.</span>
-                                    <span class="italic">Chernobyl: The History of a Nuclear Catastrophe.</span>
-                                    New York: Basic Books, 2018. ISBN 978-1-5416-1707-0.
-                                </p>
-                                <div class="mt-3 flex gap-2">
-                                    <span
-                                        class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-[#8c6b50]/10 text-[#5c4a3d] border border-[#8c6b50]/20">Lịch
-                                        sử chính trị</span>
-                                </div>
-                            </div>
-                        </li>
-                        <li class="group flex gap-4 items-start pb-6 border-b border-[#d6c7b2] last:border-0 last:pb-0">
-                            <span
-                                class="flex-shrink-0 h-8 w-8 rounded-full bg-[#8c6b50]/10 text-[#8c6b50] flex items-center justify-center font-mono text-sm font-bold mt-1 border border-[#8c6b50]/20">4</span>
-                            <div class="flex-1">
-                                <p class="text-paper-ink text-lg leading-relaxed">
-                                    <span class="font-bold uppercase tracking-wide">MAZIN, Craig.</span>
-                                    <span class="italic">Chernobyl: The Scripts.</span>
-                                    Kịch bản phim bộ HBO, 2019. Có sẵn trực tuyến.
-                                </p>
-                                <div class="mt-3 flex gap-2">
-                                    <span
-                                        class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-[#8c6b50]/10 text-[#5c4a3d] border border-[#8c6b50]/20">Kịch
-                                        bản</span>
-                                    <span
-                                        class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-[#8c6b50]/10 text-[#5c4a3d] border border-[#8c6b50]/20">Nguồn
-                                        sơ cấp</span>
-                                </div>
-                            </div>
-                        </li>
-                    </ul>
-                </div>
-            </section>
-            <div class="flex justify-between items-center pt-8 border-t border-gray-800">
-                <a class="group flex items-center space-x-2 text-muted-dark hover:text-primary transition-colors"
-                    href="index9.html">
-                    <span
-                        class="material-icons transform group-hover:-translate-x-1 transition-transform">arrow_back</span>
-                    <span class="font-medium">Trước: Những Người Dọn Dẹp (Liquidators)</span>
-                </a>
-                <a class="inline-flex items-center px-6 py-3 border border-transparent text-base font-medium rounded-full shadow-lg text-white bg-primary hover:bg-amber-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary transition-all shadow-primary/20"
-                    href="index.html">
-                    Về Trang Chủ
-                    <span class="material-icons ml-2">home</span>
-                </a>
-            </div>
-        </main>
-        <footer class="bg-black border-t border-gray-800 py-12">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-sm">
-                    <div class="space-y-4">
-                        <h4 class="font-display font-bold text-white text-lg">Dự án Chernobyl</h4>
-                        <p class="text-muted-dark leading-relaxed">
-                            Một sáng kiến giáo dục dành riêng cho việc lưu giữ ký ức và những bài
-                            học xương máu từ thảm họa năm 1986.
-                        </p>
+
+                <div class="p-8 sm:p-12 space-y-8">
+                    <!-- Item 1 -->
+                    <div class="group flex gap-6 items-start">
+                        <span
+                            class="flex-shrink-0 w-8 h-8 rounded border border-gray-700 text-gray-500 flex items-center justify-center font-mono text-xs group-hover:border-primary group-hover:text-primary transition-colors">01</span>
+                        <div class="space-y-2">
+                            <p class="text-gray-300 text-lg leading-relaxed group-hover:text-white transition-colors">
+                                <span class="font-bold uppercase tracking-wider text-gray-400">HIGGINBOTHAM,
+                                    Adam.</span>
+                                <span class="italic text-gray-200">Midnight in Chernobyl: The Untold Story of the
+                                    World's Greatest Nuclear Disaster.</span>
+                                <span class="text-gray-500 block text-sm mt-1">New York: Simon & Schuster, 2019.</span>
+                            </p>
+                        </div>
                     </div>
-                    <div class="space-y-4">
-                        <h4 class="font-display font-bold text-white text-lg">Liên kết nhanh</h4>
-                        <ul class="space-y-2 text-muted-dark">
-                            <li><a class="hover:text-primary transition-colors" href="index3.html">Dòng thời gian sự
-                                    kiện</a>
-                            </li>
-                            <li><a class="hover:text-primary transition-colors" href="index3.html">Vật lý lò RBMK</a>
-                            </li>
-                            <li><a class="hover:text-primary transition-colors" href="index6.html">Phiên tòa</a></li>
-                            <li><a class="hover:text-primary transition-colors" href="index4.html">Thư viện ảnh</a></li>
-                        </ul>
+
+                    <!-- Item 2 -->
+                    <div class="group flex gap-6 items-start">
+                        <span
+                            class="flex-shrink-0 w-8 h-8 rounded border border-gray-700 text-gray-500 flex items-center justify-center font-mono text-xs group-hover:border-primary group-hover:text-primary transition-colors">02</span>
+                        <div class="space-y-2">
+                            <p class="text-gray-300 text-lg leading-relaxed group-hover:text-white transition-colors">
+                                <span class="font-bold uppercase tracking-wider text-gray-400">ALEXIEVICH,
+                                    Svetlana.</span>
+                                <span class="italic text-gray-200">Voices from Chernobyl: The Oral History of a Nuclear
+                                    Disaster.</span>
+                                <span class="text-gray-500 block text-sm mt-1">London: Dalkey Archive Press,
+                                    2005.</span>
+                            </p>
+                        </div>
                     </div>
-                    <div class="space-y-4">
-                        <h4 class="font-display font-bold text-white text-lg">Liên hệ</h4>
-                        <p class="text-muted-dark">
-                            Câu hỏi hoặc đính chính?<br />
-                            <a class="text-primary hover:underline"
-                                href="mailto:info@chernobyl-edu.com">info@chernobyl-edu.com</a>
-                        </p>
-                        <div class="flex space-x-4">
-                            <!-- Social links removed -->
+
+                    <!-- Item 3 -->
+                    <div class="group flex gap-6 items-start">
+                        <span
+                            class="flex-shrink-0 w-8 h-8 rounded border border-gray-700 text-gray-500 flex items-center justify-center font-mono text-xs group-hover:border-primary group-hover:text-primary transition-colors">03</span>
+                        <div class="space-y-2">
+                            <p class="text-gray-300 text-lg leading-relaxed group-hover:text-white transition-colors">
+                                <span class="font-bold uppercase tracking-wider text-gray-400">MAZIN, Craig.</span>
+                                <span class="italic text-gray-200">Chernobyl: The Scripts.</span>
+                                <span class="text-gray-500 block text-sm mt-1">HBO Miniseries Scripts, 2019.</span>
+                            </p>
                         </div>
                     </div>
                 </div>
-                <div class="mt-12 border-t border-gray-800 pt-8 text-center text-xs text-muted-dark">
-                    © 2023 Dự án Giáo dục Chernobyl. Mọi quyền được bảo lưu.
-                </div>
+            </section>
+        </main>
+
+        <footer class="bg-black border-t border-white/10 py-16 reveal relative z-10">
+            <div class="max-w-7xl mx-auto px-6 text-center space-y-6">
+                <span class="material-icons text-primary/30 text-4xl">radioactive</span>
+                <p class="text-xs font-mono text-gray-600 uppercase tracking-[0.5em]">Dự án Góc Nhìn Lịch Sử // 2023</p>
             </div>
         </footer>
+
+        <a id="floating-prev-btn" href="index9.html"
+            class="fixed top-1/2 left-8 -translate-y-1/2 bg-transparent hover:bg-primary text-white p-4 rounded-full border border-white/20 hover:border-primary transition-all duration-300 z-50 flex items-center justify-center group backdrop-blur-sm">
+            <span class="material-icons">arrow_back</span>
+        </a>
+
+        <a id="floating-next-btn" href="index11.html"
+            class="fixed top-1/2 right-8 -translate-y-1/2 bg-transparent hover:bg-primary text-white p-4 rounded-full border border-white/20 hover:border-primary transition-all duration-300 z-50 flex items-center justify-center group backdrop-blur-sm">
+            <span class="material-icons">arrow_forward</span>
+        </a>
+
+        <script src="js/transitions.js"></script>
     </div>
-
-
-    <a id="floating-prev-btn" href="index9.html"
-        class="fixed top-1/2 left-8 -translate-y-1/2 bg-gray-800 hover:bg-gray-700 text-white p-4 rounded-full shadow-lg transition-all duration-300 z-50 flex items-center justify-center group border border-gray-600">
-        <span class="material-icons">arrow_back</span>
-    </a>
 </body>
 
 </html>

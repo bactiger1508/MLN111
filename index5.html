@@ -1,5 +1,5 @@
 ﻿<!DOCTYPE html>
-<html lang="vi">
+<html class="dark" lang="vi">
 
 <head>
     <meta charset="utf-8" />
@@ -37,6 +37,7 @@
         href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&amp;family=Inter:wght@300;400;600&amp;display=swap"
         rel="stylesheet" />
     <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+    <link href="css/animations.css" rel="stylesheet" />
     <style>
         .glitch-text {
             position: relative;
@@ -59,15 +60,16 @@
 
 <body
     class="bg-background-light dark:bg-background-dark text-gray-800 dark:text-gray-300 font-body transition-colors duration-500 min-h-screen flex flex-col">
+    <div class="page-transition-overlay"></div>
 
-    <header class="relative py-24 lg:py-40 overflow-hidden">
+    <header class="relative py-24 lg:py-40 overflow-hidden reveal">
         <div class="absolute inset-0 bg-blue-900/10 dark:bg-blue-950/30 pointer-events-none z-10"></div>
         <div
             class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1605218457298-634e2c2b339f?q=80&amp;w=2670&amp;auto=format&amp;fit=crop')] bg-cover bg-center opacity-10 dark:opacity-20 pointer-events-none grayscale mix-blend-multiply">
         </div>
         <div class="relative max-w-5xl mx-auto px-4 text-center z-20">
-            <h1 class="font-display text-4xl md:text-6xl font-bold text-black dark:text-white mb-6 tracking-wider leading-tight drop-shadow-lg"
-                data-text="KẺ THÙ VÔ HÌNH">
+            <h1 class="font-display text-4xl md:text-6xl font-bold text-black dark:text-white mb-6 tracking-wider leading-tight drop-shadow-lg glitch"
+                data-text="HÌNH HÀI CỦA PHÓNG XẠ">
                 HÌNH HÀI CỦA <span class="text-primary animate-pulse">PHÓNG XẠ</span>
             </h1>
             <p class="max-w-3xl mx-auto text-lg md:text-xl text-gray-700 dark:text-gray-400 font-light italic">
@@ -77,7 +79,7 @@
             <div class="w-16 h-1 bg-primary mx-auto mt-10 shadow-[0_0_10px_rgba(226,245,34,0.6)]"></div>
         </div>
     </header>
-    <main class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+    <main class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 reveal">
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
             <article
                 class="group relative bg-surface-light dark:bg-surface-dark border border-gray-200 dark:border-gray-800 overflow-hidden shadow-lg hover:shadow-toxic-hover dark:shadow-none hover:border-primary transition-all duration-500">
@@ -115,16 +117,17 @@
                         src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxDXZ0ptePfnVqdQRutDGyB90x8bSQFI9Sh9_LZ6cfJEqnQUrg0eHwXVkfCIltaj2rKtBIqNOxygGGXQHwJp4TCH3k3i8Cbo6FojJRvb7-Qglmvm9IZWU63aSPZV9C2SlbUta9_VPjrJl-eu3xLOBx9GbucfR8SHsTqpaKT2hYj0Utv1CYubEi-B1KRpVVy-7cHUn-1JXYtYLngj7S7uJpG5Y2RSbPsc_OiQFenwT1nK9wVUm5Cm0TEMZBtmI05U6-a36tmboZjnM" />
                 </div>
                 <div class="p-8 relative">
-                    <h3
-                        class="font-display text-lg font-bold text-gray-900 dark:text-gray-100 mb-3 group-hover:text-primary transition-colors">
-                        Cấu Trúc Tế Bào Tan Rã</h3>
-                    <p class="text-sm text-gray-500 dark:text-gray-400 mb-6 leading-relaxed">
-                        Cơ thể quay lưng lại với chính nó. DNA tháo xoắn. Một sự diễn giải nghệ thuật đầy ám ảnh về sự
-                        nhiễm độc, nơi bản thiết kế của sự sống bị xóa sổ bởi ngọn lửa vô hình từ lõi phản ứng.
+                    <h1 class="font-display font-bold text-5xl text-transparent bg-clip-text bg-gradient-to-r from-red-600 to-red-900 mb-6 drop-shadow-2xl glitch"
+                        data-text="3.6 ROENTGEN">
+                        3.6 ROENTGEN
+                    </h1>
+                    <p class="text-sm text-gray-500 dark:text-gray-400 mb-6 leading-relaxed text-justify">
+                        “Phơi nhiễm phóng xạ” gây ra những tổn thương kinh hoàng: tủy sống chết dần, hệ thống miễn dịch
+                        yếu đi, các cơ quan nội tạng và mô mềm bắt đầu phân hủy. Thậm chí động mạch, tĩnh mạch bị hủy
+                        hoại đến mức có thể không còn tìm thấy chỗ để tiêm morphin. Nỗi đau là không thể tưởng tượng.
                     </p>
                     <blockquote class="text-xs border-l-2 border-primary pl-4 italic text-gray-600 dark:text-gray-500">
-                        "Nguyên tử là thứ khiến ta phải khiêm nhường. Nó là sự sáng tạo và hủy diệt gói gọn trong sự im
-                        lặng."
+                        "Và dần dần, cái chết sẽ đến sau 3 ngày."
                     </blockquote>
                 </div>
             </article>
@@ -219,9 +222,19 @@
                 </div>
             </article>
         </div>
+
+        <div class="mt-20 pt-10 border-t border-gray-200 dark:border-gray-800">
+            <div class="max-w-4xl mx-auto text-center space-y-6">
+                <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed text-justify">
+                    IAEA báo cáo: "Vụ nổ Chernobyl đưa lượng phóng xạ vào khí quyển nhiều gấp 400 lần bom Hiroshima."
+                    Hơn 320.000 người phải rời bỏ nhà cửa, để lại "Khu vực cấm" rộng 1.660 dặm vuông — một vết sẹo vĩnh
+                    cửu trên mặt đất.
+                </p>
+            </div>
+        </div>
     </main>
     <section
-        class="bg-gray-100 dark:bg-surface-dark border-t border-gray-200 dark:border-gray-800 py-20 relative overflow-hidden">
+        class="bg-gray-100 dark:bg-surface-dark border-t border-gray-200 dark:border-gray-800 py-20 relative overflow-hidden reveal">
         <div class="absolute inset-0 bg-gradient-to-b from-transparent to-black/20 pointer-events-none"></div>
         <div class="max-w-4xl mx-auto px-4 text-center relative z-10">
             <span class="material-icons text-5xl text-primary mb-6 animate-pulse">science</span>
@@ -236,7 +249,7 @@
             <!-- Science button removed (non-functional) -->
         </div>
     </section>
-    <footer class="bg-background-light dark:bg-black border-t border-gray-300 dark:border-gray-900 py-12">
+    <footer class="bg-background-light dark:bg-black border-t border-gray-300 dark:border-gray-900 py-12 reveal">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center">
             <div class="flex items-center mb-6 md:mb-0">
                 <span
@@ -272,13 +285,16 @@
     </script>
 
     <a id="floating-next-btn" href="index6.html"
-        class="fixed top-1/2 right-8 -translate-y-1/2 bg-primary hover:bg-red-700 text-white p-4 rounded-full shadow-lg transition-all duration-300 z-50 flex items-center justify-center group">
+        class="fixed top-1/2 right-8 -translate-y-1/2 bg-transparent hover:bg-primary text-white p-4 rounded-full border border-white/20 hover:border-primary transition-all duration-300 z-50 flex items-center justify-center group backdrop-blur-sm">
         <span class="material-icons">arrow_forward</span>
     </a>
     <a id="floating-prev-btn" href="index4.html"
-        class="fixed top-1/2 left-8 -translate-y-1/2 bg-gray-800 hover:bg-gray-700 text-white p-4 rounded-full shadow-lg transition-all duration-300 z-50 flex items-center justify-center group border border-gray-600">
+        class="fixed top-1/2 left-8 -translate-y-1/2 bg-transparent hover:bg-primary text-white p-4 rounded-full border border-white/20 hover:border-primary transition-all duration-300 z-50 flex items-center justify-center group backdrop-blur-sm">
         <span class="material-icons">arrow_back</span>
     </a>
+    <script src="js/transitions.js"></script>
+
+
 </body>
 
 </html>
