@@ -152,4 +152,21 @@ document.addEventListener('DOMContentLoaded', () => {
             card.style.setProperty('--mouse-y', `${y}px`);
         });
     });
+
+    // --- AUDIO AUTO-PLAY & SPEED CONTROL ---
+    const audio = document.querySelector('audio');
+    if (audio) {
+        audio.playbackRate = 1.2;
+        // Attempt to play immediately
+        const playPromise = audio.play();
+
+        if (playPromise !== undefined) {
+            playPromise.catch(error => {
+                console.log("Auto-play prevented (browser policy):", error);
+                document.addEventListener('click', () => {
+                    audio.play();
+                }, { once: true });
+            });
+        }
+    }
 });
